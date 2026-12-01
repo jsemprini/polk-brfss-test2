@@ -1,0 +1,13 @@
+file,same_structure,rows,max_abs_numeric_difference,exact_csv_bytes
+coverage.csv,True,11,0.0,True
+data_summary.csv,True,1,0.0,True
+disparities_pooled.csv,True,192,0.0,True
+estimates_long.csv,True,160,0.0,True
+gap_change.csv,True,12,0.0,True
+polk_vs_iowa_gap.csv,True,40,0.0,True
+sensitivity_estimates.csv,True,840,0.0,True
+sensitivity_gap_conservative.csv,True,40,0.0,True
+study_population.csv,True,7,0.0,True
+trends.csv,True,24,0.0,True
+trends_all_waves.csv,True,24,0.0,True
+validation_cervical_2024.csv,True,5,0.0,True

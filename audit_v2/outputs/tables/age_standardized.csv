@@ -1,0 +1,161 @@
+outcome,year,sex,geo,age_standardized_pct,se_pct,lcl_pct,ucl_pct,min_age_cell_n,n_analysed,flag,reference
+breast,2012,Women,Polk County,76.62067565028885,3.11147085713659,70.52219277030113,82.71915853027657,36.0,230,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2012,Women,Nearby counties,78.21967853350637,3.45184489380775,71.45406254164317,84.98529452536955,28.0,164,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2012,Women,Other metro counties,85.56755902905454,1.670416374844546,82.29354293435922,88.84157512374983,89.0,516,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2012,Women,Iowa overall,79.63220191037095,1.025951781928113,77.62133641779185,81.64306740295007,342.0,1930,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2014,Women,Polk County,84.38578938582232,3.085019536913917,78.33915109347103,90.4324276781736,37.0,254,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2014,Women,Nearby counties,83.09924547530755,3.3134462342931297,76.60489085609301,89.59360009452209,43.0,209,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2014,Women,Other metro counties,83.0418159057136,1.8312790349675978,79.4525089971771,86.63112281425009,92.0,593,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2014,Women,Iowa overall,80.82072402618456,1.0190025834056617,78.82347896270947,82.81796908965966,382.0,2228,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2016,Women,Polk County,80.69811241377032,3.603873052789166,73.63452123030355,87.76170359723709,48.0,250,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2016,Women,Nearby counties,75.73898622216882,4.3034471005123285,67.30422990516466,84.17374253917299,41.0,185,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2016,Women,Other metro counties,81.56820908752655,2.3050524037445,77.05030637618734,86.08611179886577,74.0,429,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2016,Women,Iowa overall,77.4798771412241,1.2092478655634702,75.1097513247197,79.85000295772849,371.0,1925,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2018,Women,Polk County,79.64988543913815,2.8316736492881454,74.09980508653338,85.19996579174291,44.0,263,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2018,Women,Nearby counties,78.64778862847878,3.166109077882799,72.4422148358285,84.85336242112906,44.0,211,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2018,Women,Other metro counties,84.11917327180417,1.7538586881633331,80.68161024300404,87.5567363006043,98.0,513,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2018,Women,Iowa overall,80.50913400637809,0.9417320152932045,78.6633392564034,82.35492875635278,415.0,2195,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2020,Women,Polk County,84.45679690591128,3.000372866065478,78.57606608842293,90.3375277233996,47.0,220,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2020,Women,Nearby counties,83.48070934588152,3.3184008140325156,76.97664375037779,89.98477494138525,30.0,155,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2020,Women,Other metro counties,84.90371330822738,1.5227595350588248,81.91910461951208,87.88832199694268,114.0,636,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2020,Women,Iowa overall,80.69432516868955,1.0090963367746928,78.71649634861116,82.67215398876795,474.0,2278,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2022,Women,Polk County,80.7626465545541,3.6985337964337477,73.51352031354395,88.01177279556424,40.0,161,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2022,Women,Nearby counties,73.78326150256686,5.304266420823847,63.386899317752125,84.1796236873816,29.0,116,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2022,Women,Other metro counties,82.83899960023449,1.9166798922049941,79.0823070115127,86.59569218895628,136.0,636,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2022,Women,Iowa overall,79.27592087911451,1.233880186752287,76.85751571308002,81.69432604514898,427.0,2009,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2024,Women,Polk County,82.87141953209122,3.2164896563876213,76.56709980557149,89.17573925861096,41.0,229,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2024,Women,Nearby counties,74.59736040486871,4.016045985133703,66.72591027400665,82.46881053573077,37.0,153,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2024,Women,Other metro counties,85.01002415488988,1.9660675202632691,81.15653181517388,88.86351649460588,130.0,565,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+breast,2024,Women,Iowa overall,79.79666983789183,1.2004378499321509,77.44381165202482,82.14952802375885,401.0,1829,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2012,Women,Polk County,86.52378320146738,2.485650976770449,81.6519072869973,91.39565911593746,31.0,255,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2012,Women,Nearby counties,92.53654934812425,1.9247977383583148,88.76394578094195,96.30915291530656,24.0,203,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2012,Women,Other metro counties,88.87633236227369,1.6717453260688402,85.59971152317875,92.1529532013686,70.0,585,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2012,Women,Iowa overall,86.91573995033046,0.9429111790243191,85.0676340394428,88.76384586121813,232.0,2034,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2014,Women,Polk County,89.8478371444836,2.89280581531793,84.17793774646046,95.51773654250675,18.0,259,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2014,Women,Nearby counties,85.40705572825188,3.1055784881564854,79.32012189146516,91.49398956503859,24.0,230,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2014,Women,Other metro counties,86.93794558530954,1.7957186053523637,83.4183371188189,90.45755405180016,73.0,591,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2014,Women,Iowa overall,84.49392281287591,1.0211658144117362,82.49243781662891,86.49540780912291,230.0,2147,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2016,Women,Polk County,86.66155913684001,2.9283485067862123,80.92199606353904,92.401122210141,34.0,240,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2016,Women,Nearby counties,82.7313563403007,3.1112969363932717,76.6332143449699,88.82949833563151,32.0,204,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2016,Women,Other metro counties,84.88021053243916,2.0417269390897093,80.87842573182334,88.881995333055,62.0,448,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2016,Women,Iowa overall,81.70302091906235,1.155206076721853,79.43881700868752,83.96722482943719,220.0,1778,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2018,Women,Polk County,84.05006462440582,2.2515504960052866,79.63702565223547,88.46310359657618,54.0,311,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2018,Women,Nearby counties,79.19762783951217,2.979140045260864,73.35851335080086,85.03674232822345,36.0,232,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2018,Women,Other metro counties,84.09188290712939,1.685677648632153,80.78795471581037,87.3958110984484,99.0,598,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2018,Women,Iowa overall,81.11452792219285,0.9150442396623083,79.32104121245473,82.90801463193097,333.0,2301,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2020,Women,Polk County,75.52725898299903,3.372258311505706,68.91763269244784,82.1368852735502,28.0,226,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2020,Women,Nearby counties,77.8037829107334,3.3375616230784715,71.2621621294996,84.34540369196722,28.0,198,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2020,Women,Other metro counties,81.41404655653197,1.5803529374062442,78.31655479921574,84.5115383138482,136.0,716,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2020,Women,Iowa overall,77.08899286515452,1.0335147781238045,75.06330390003187,79.11468183027718,347.0,2300,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2022,Women,Polk County,54.04002425713331,4.011003756407565,46.17845689457448,61.90159161969214,29.0,196,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2022,Women,Nearby counties,48.669706481822836,4.9748153238113995,38.91906844715249,58.420344516493174,27.0,128,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2022,Women,Other metro counties,50.86612498088239,2.469727788163025,46.025458516082864,55.706791445681915,119.0,678,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2022,Women,Iowa overall,50.390307910409206,1.4366460677191364,47.574481617679695,53.20613420313871,291.0,1919,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2024,Women,Polk County,62.578736350432585,3.6804558226354964,55.36504293806701,69.79242976279816,58.0,337,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2024,Women,Nearby counties,61.9788175654054,4.293525705366483,53.56350718288709,70.3941279479237,30.0,152,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2024,Women,Other metro counties,65.37399172269122,2.4986616315668355,60.47661492482022,70.27136852056222,108.0,653,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+cervical,2024,Women,Iowa overall,63.78209520997522,1.364278781446717,61.10810879833966,66.45608162161079,314.0,1968,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+psa,2012,Men,Polk County,53.25419355027653,4.512527961986068,44.409638744783834,62.09874835576923,28.0,142,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+psa,2012,Men,Nearby counties,48.14689969186784,4.757015347593797,38.823149610584,57.470649773151685,18.0,134,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+psa,2012,Men,Other metro counties,58.01892183180727,2.9234664194758744,52.28892764963455,63.748916013979986,45.0,353,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+psa,2012,Men,Iowa overall,54.030900742750795,1.490575676672257,51.10937241647318,56.95242906902842,192.0,1308,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+psa,2014,Men,Polk County,51.8794168158642,4.483397409072715,43.09195789408168,60.66687573764672,30.0,175,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+psa,2014,Men,Nearby counties,51.337715801632896,4.429745930389528,42.65541377806942,60.02001782519637,30.0,180,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+psa,2014,Men,Other metro counties,55.646528513853376,2.880480661571422,50.000786417173394,61.292270610533365,51.0,398,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+psa,2014,Men,Iowa overall,52.6508064576901,1.4463441329867233,49.815971957036126,55.485640958344085,225.0,1591,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+psa,2016,Men,Polk County,42.92400515278715,4.602862634863047,33.90239438845558,51.94561591711873,32.0,168,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+psa,2016,Men,Nearby counties,54.43953620496873,5.221064472046042,44.206249839758485,64.67282257017898,27.0,148,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+psa,2016,Men,Other metro counties,46.64760025694753,3.094187996719838,40.58299178337665,52.71220873051842,49.0,354,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+psa,2016,Men,Iowa overall,45.83902883500433,1.5185530654481807,42.86266482672589,48.81539284328276,234.0,1497,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+psa,2018,Men,Polk County,31.93386234487227,3.367846341967225,25.332883514616512,38.53484117512803,27.0,204,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+psa,2018,Men,Nearby counties,38.69755164252485,4.044364527611567,30.770597168406184,46.62450611664352,36.0,192,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+psa,2018,Men,Other metro counties,40.42055291647624,2.643177174267257,35.23992565491241,45.60118017804006,62.0,410,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+psa,2018,Men,Iowa overall,37.92688912641348,1.20962934709991,35.55601560609765,40.2977626467293,292.0,1846,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+psa,2020,Men,Polk County,34.84961921658016,3.9807206699149793,27.0474067035468,42.65183172961351,28.0,158,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+psa,2020,Men,Nearby counties,31.244678920303535,4.2741570222821395,22.867331156630545,39.62202668397653,15.0,124,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+psa,2020,Men,Other metro counties,37.525482791802844,2.379806232142634,32.86106257680328,42.18990300680241,100.0,526,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+psa,2020,Men,Iowa overall,34.96754988883603,1.227970333478169,32.56072803521882,37.37437174245325,327.0,1899,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2012,Both sexes,Polk County,66.80126318243688,2.6284050086661406,61.64958936545125,71.95293699942252,72.0,390,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2012,Both sexes,Nearby counties,66.3727754484255,3.044326794072732,60.40589493204295,72.33965596480806,59.0,315,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2012,Both sexes,Other metro counties,72.15464659919381,1.7069512192393788,68.80902220948462,75.50027098890298,158.0,905,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2012,Both sexes,Iowa overall,66.43270887346495,0.9175088527976333,64.6343915219816,68.23102622494831,637.0,3387,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2012,Women,Polk County,68.75184828214644,3.347013877933468,62.19170108139684,75.31199548289604,41.0,236,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2012,Women,Nearby counties,73.42011314980404,3.607299572910546,66.34980598689937,80.4904203127087,32.0,168,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2012,Women,Other metro counties,73.42843216143345,2.191439776054081,69.13321020036746,77.72365412249945,102.0,523,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2012,Women,Iowa overall,69.12312403418012,1.171256282006316,66.82746172144773,71.4187863469125,396.0,1968,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2012,Men,Polk County,63.88434261309084,4.1922535007123685,55.667525751694605,72.10115947448708,31.0,154,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2012,Men,Nearby counties,60.64884066983871,4.609885771863877,51.61346455698551,69.6842167826919,27.0,147,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2012,Men,Other metro counties,71.00260673287634,2.6076471133058514,65.89161839079688,76.11359507495582,56.0,382,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2012,Men,Iowa overall,63.77003523432094,1.4109659457277095,61.00454198069464,66.53552848794725,241.0,1419,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2014,Both sexes,Polk County,67.40183764727644,2.7220338583853816,62.06665128484108,72.73702400971177,72.0,445,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2014,Both sexes,Nearby counties,69.45968331705016,2.900359607002785,63.774978487324695,75.14438814677563,80.0,395,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2014,Both sexes,Other metro counties,71.7667413399549,1.6918681369419006,68.45067979154878,75.08280288836102,162.0,1020,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2014,Both sexes,Iowa overall,67.58013818629907,0.900092663469141,65.81595656589954,69.34431980669858,716.0,3966,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2014,Women,Polk County,65.2941574904866,3.6121618576835206,58.2143202494269,72.37399473154629,40.0,256,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2014,Women,Nearby counties,71.26723235061567,4.028649462892822,63.371079403345746,79.1633852978856,51.0,214,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2014,Women,Other metro counties,74.49911625873628,2.1298577811594197,70.32459500766382,78.67363750980874,104.0,601,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2014,Women,Iowa overall,68.80001340072775,1.1805056054976557,66.48622241395233,71.11380438750315,449.0,2283,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2014,Men,Polk County,69.79654108800327,4.138354021825203,61.68536720522586,77.90771497078066,32.0,189,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2014,Men,Nearby counties,68.29526227301713,4.089563171339323,60.279718457192054,76.31080608884221,29.0,181,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2014,Men,Other metro counties,68.79398825893924,2.6432121234248025,63.61329249702663,73.97468402085185,58.0,419,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2014,Men,Iowa overall,66.3287976068023,1.365532856732507,63.652353207606595,69.00524200599801,267.0,1683,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2016,Both sexes,Polk County,73.91921084199744,2.922699138315842,68.19072053089839,79.64770115309649,91.0,443,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2016,Both sexes,Nearby counties,73.43596449692726,3.2179433625088545,67.1287955064099,79.74313348744461,71.0,336,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2016,Both sexes,Other metro counties,72.82338843215433,1.922117576414036,69.05603798238282,76.59073888192584,149.0,820,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2016,Both sexes,Iowa overall,68.02250282853922,0.9828396015587255,66.09613720948411,69.94886844759432,698.0,3545,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2016,Women,Polk County,73.31862838333494,4.051856045436712,65.37699053427897,81.2602662323909,54.0,257,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2016,Women,Nearby counties,67.62333628017882,4.782270598644639,58.25008590683534,76.99658665352231,39.0,181,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2016,Women,Other metro counties,73.2822789392007,2.5766858096732874,68.23197475224106,78.33258312616034,91.0,441,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2016,Women,Iowa overall,68.2907462215764,1.342428219632632,65.65958691109644,70.92190553205636,423.0,1962,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2016,Men,Polk County,74.34085595532824,4.084266469807907,66.33569367450475,82.34601823615174,37.0,186,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2016,Men,Nearby counties,78.86875815595256,4.204072449548729,70.62877615483706,87.10874015706807,32.0,155,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2016,Men,Other metro counties,72.17044168999666,2.8785513229675734,66.52848109698022,77.81240228301311,58.0,379,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2016,Men,Iowa overall,67.70048872929793,1.4462429764555031,64.86585249544515,70.53512496315072,275.0,1583,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2018,Both sexes,Polk County,70.70614841690505,2.271235832539266,66.25452618512809,75.157770648682,82.0,492,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2018,Both sexes,Nearby counties,78.39279222508682,2.2300664102557164,74.02186206098561,82.76372238918802,90.0,416,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2018,Both sexes,Other metro counties,74.77304367792954,1.5777895350222881,71.68057618928586,77.86551116657321,196.0,979,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2018,Both sexes,Iowa overall,70.67512036046676,0.7866473678704151,69.13329151944075,72.21694920149278,834.0,4251,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2018,Women,Polk County,72.66347193847893,3.085053382707062,66.6167673083731,78.71017656858477,47.0,267,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2018,Women,Nearby counties,78.52508205244553,3.089725399954861,72.469220268534,84.58094383635706,50.0,214,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2018,Women,Other metro counties,76.3221847566629,2.100125431393888,72.20593891113089,80.43843060219493,114.0,527,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2018,Women,Iowa overall,73.46864977215853,1.052774994304074,71.40521078332253,75.53208876099451,467.0,2247,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2018,Men,Polk County,68.53558699544597,3.357990559996334,61.95392549785315,75.11724849303877,35.0,225,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2018,Men,Nearby counties,78.43335840665998,3.1931660794924266,72.17475289085482,84.69196392246513,40.0,201,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2018,Men,Other metro counties,73.05561606022876,2.3560953029440714,68.43766926645839,77.67356285399913,81.0,451,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2018,Men,Iowa overall,67.8518261969993,1.1702333125240862,65.55816890445209,70.1454834895465,363.0,1995,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2020,Both sexes,Polk County,72.71532178025993,2.6461875771383325,67.52879412906879,77.90184943145105,92.0,397,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2020,Both sexes,Nearby counties,75.02397357418201,2.9589651674454776,69.22440184598887,80.82354530237514,52.0,288,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2020,Both sexes,Other metro counties,75.80343730243212,1.4118040651208126,73.03630133479533,78.5705732700689,250.0,1209,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2020,Both sexes,Iowa overall,71.10527236129457,0.8231229635433102,69.49195135274968,72.71859336983945,920.0,4329,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2020,Women,Polk County,72.24743174009343,3.547420103565239,65.29448833710558,79.2003751430813,55.0,224,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2020,Women,Nearby counties,75.89662359513264,3.9409947518388835,68.17227388152843,83.62097330873685,36.0,159,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2020,Women,Other metro counties,78.35626030213996,1.8315481735268229,74.76642588202739,81.94609472225252,127.0,646,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2020,Women,Iowa overall,72.51323737814072,1.1282657770935944,70.30183645503728,74.72463830124416,525.0,2311,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2020,Men,Polk County,73.49929769094148,3.965078629673054,65.72774357678229,81.27085180510066,37.0,173,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2020,Men,Nearby counties,74.53568602956032,4.333449064215947,66.04212586369707,83.02924619542358,16.0,129,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2020,Men,Other metro counties,72.86291328275396,2.179704940751609,68.59069159888081,77.13513496662713,123.0,563,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2020,Men,Iowa overall,69.65718834724439,1.2015648962727,67.3021211505499,72.01225554393888,395.0,2018,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2022,Both sexes,Polk County,77.23074748565534,2.79771276066768,71.74723047474669,82.714264496564,77.0,317,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2022,Both sexes,Nearby counties,75.1074165819209,3.2775031500998324,68.68351040772524,81.53132275611658,61.0,253,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2022,Both sexes,Other metro counties,76.76184655550624,1.5732530665288216,73.67827054510975,79.84542256590274,295.0,1224,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2022,Both sexes,Iowa overall,72.91818028110389,0.9355192816527327,71.08456248906452,74.75179807314323,982.0,3954,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2022,Women,Polk County,78.32616924981485,4.135026892338765,70.22151654083088,86.43082195879884,43.0,161,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2022,Women,Nearby counties,77.00014590608954,5.017869403866122,67.16512187451194,86.83516993766715,32.0,119,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2022,Women,Other metro counties,76.64123695492441,2.228213496197092,72.27393850237812,81.0085354074707,159.0,643,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2022,Women,Iowa overall,74.01178672810916,1.3353955665677189,71.39441141763643,76.62916203858188,506.0,2040,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2022,Men,Polk County,76.15601789607199,3.8121249085293747,68.6842530753544,83.62778271678955,34.0,156,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2022,Men,Nearby counties,73.44242361907246,4.296329996407291,65.02161682611415,81.86323041203075,29.0,134,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2022,Men,Other metro counties,76.86545099214126,2.219858879573324,72.51452758817754,81.21637439610497,136.0,581,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2022,Men,Iowa overall,71.86846279091182,1.308983673476753,69.30285479089738,74.43407079092627,476.0,1914,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2024,Both sexes,Polk County,78.7616350665664,2.398857574258369,74.05987422102001,83.4633959121128,98.0,480,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2024,Both sexes,Nearby counties,78.59700158739184,2.839986447800901,73.03062814970208,84.1633750250816,72.0,287,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2024,Both sexes,Other metro counties,78.77153916867249,1.748654332891029,75.34417667620608,82.1989016611389,257.0,1050,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2024,Both sexes,Iowa overall,73.54031594071746,0.9355832238388737,71.70657282199326,75.37405905944166,914.0,3617,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2024,Women,Polk County,80.4506994046033,3.3901028150150405,73.80609788717382,87.09530092203278,53.0,235,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2024,Women,Nearby counties,73.56673596980583,4.0632389208787805,65.60278768488342,81.53068425472824,45.0,161,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2024,Women,Other metro counties,80.28312642281347,2.3032383894608297,75.76877917947023,84.79747366615669,154.0,581,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2024,Women,Iowa overall,74.28876153746826,1.3120048083987237,71.71723211300677,76.86029096192975,485.0,1888,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2024,Men,Polk County,77.49315355075758,3.3446920857024187,70.93755706278084,84.04875003873433,45.0,245,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2024,Men,Nearby counties,83.67664548727038,3.874914288288249,76.08181348222541,91.27147749231536,27.0,126,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2024,Men,Other metro counties,77.30573547439471,2.6475682784797128,72.11650164857447,82.49496930021495,103.0,469,ok,2012 Iowa eligible age distribution; reference weights treated as fixed
+crc,2024,Men,Iowa overall,72.83270764058877,1.3419656625263934,70.20245494203704,75.4629603391405,429.0,1729,ok,2012 Iowa eligible age distribution; reference weights treated as fixed

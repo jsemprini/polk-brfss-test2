@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "primary_prevalence_cells": 160,
+  "primary_variance_checks": 160,
+  "statsmodels_weighted_mean_checks": 160,
+  "v1_exact_csv_tables": 12,
+  "v1_main_tables": 11,
+  "v1_cervical_validation_tables": 1,
+  "reports_pdf_pages": {
+    "Audit_Report": 4,
+    "Corrected_Findings": 12,
+    "One_Page_Brief": 1
+  },
+  "notebook_code_cells_executed": 8,
+  "notebook_error_outputs": 0,
+  "document_pages_visually_inspected": 17
+}

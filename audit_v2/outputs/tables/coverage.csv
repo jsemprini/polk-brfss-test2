@@ -1,0 +1,481 @@
+year,outcome,geo,n_eligible,n_valid,valid_pct,fielded
+2011,breast,Polk County,256,0,0.0,False
+2011,breast,Nearby counties,162,0,0.0,False
+2011,breast,Other metro counties,694,0,0.0,False
+2011,breast,Iowa overall,2029,0,0.0,False
+2011,cervical,Polk County,0,0,,False
+2011,cervical,Nearby counties,0,0,,False
+2011,cervical,Other metro counties,0,0,,False
+2011,cervical,Iowa overall,0,0,,False
+2011,psa,Polk County,171,0,0.0,False
+2011,psa,Nearby counties,118,0,0.0,False
+2011,psa,Other metro counties,474,0,0.0,False
+2011,psa,Iowa overall,1404,0,0.0,False
+2011,crc,Polk County,437,0,0.0,False
+2011,crc,Nearby counties,288,0,0.0,False
+2011,crc,Other metro counties,1208,0,0.0,False
+2011,crc,Iowa overall,3554,0,0.0,False
+2011,crc_all,Polk County,437,0,0.0,False
+2011,crc_all,Nearby counties,288,0,0.0,False
+2011,crc_all,Other metro counties,1208,0,0.0,False
+2011,crc_all,Iowa overall,3554,0,0.0,False
+2011,cervical_hpv,Polk County,0,0,,False
+2011,cervical_hpv,Nearby counties,0,0,,False
+2011,cervical_hpv,Other metro counties,0,0,,False
+2011,cervical_hpv,Iowa overall,0,0,,False
+2011,psa_recommended,Polk County,171,0,0.0,False
+2011,psa_recommended,Nearby counties,118,0,0.0,False
+2011,psa_recommended,Other metro counties,474,0,0.0,False
+2011,psa_recommended,Iowa overall,1404,0,0.0,False
+2011,psa_both_talk,Polk County,171,0,0.0,False
+2011,psa_both_talk,Nearby counties,118,0,0.0,False
+2011,psa_both_talk,Other metro counties,474,0,0.0,False
+2011,psa_both_talk,Iowa overall,1404,0,0.0,False
+2012,breast,Polk County,240,230,95.83333333333333,True
+2012,breast,Nearby counties,174,164,94.25287356321839,True
+2012,breast,Other metro counties,527,516,97.91271347248576,True
+2012,breast,Iowa overall,1998,1930,96.5965965965966,True
+2012,cervical,Polk County,259,255,98.45559845559846,True
+2012,cervical,Nearby counties,205,203,99.02439024390245,True
+2012,cervical,Other metro counties,589,585,99.32088285229202,True
+2012,cervical,Iowa overall,2051,2034,99.17113603120428,True
+2012,psa,Polk County,156,142,91.02564102564102,True
+2012,psa,Nearby counties,149,134,89.93288590604027,True
+2012,psa,Other metro counties,389,353,90.74550128534705,True
+2012,psa,Iowa overall,1454,1308,89.95873452544704,True
+2012,crc,Polk County,404,390,96.53465346534654,True
+2012,crc,Nearby counties,332,315,94.87951807228916,True
+2012,crc,Other metro counties,945,905,95.76719576719577,True
+2012,crc,Iowa overall,3562,3387,95.08702975856261,True
+2012,crc_all,Polk County,404,0,0.0,False
+2012,crc_all,Nearby counties,332,0,0.0,False
+2012,crc_all,Other metro counties,945,0,0.0,False
+2012,crc_all,Iowa overall,3562,0,0.0,False
+2012,cervical_hpv,Polk County,259,0,0.0,False
+2012,cervical_hpv,Nearby counties,205,0,0.0,False
+2012,cervical_hpv,Other metro counties,589,0,0.0,False
+2012,cervical_hpv,Iowa overall,2051,0,0.0,False
+2012,psa_recommended,Polk County,156,142,91.02564102564102,True
+2012,psa_recommended,Nearby counties,149,135,90.60402684563758,True
+2012,psa_recommended,Other metro counties,389,358,92.03084832904884,True
+2012,psa_recommended,Iowa overall,1454,1329,91.40302613480056,True
+2012,psa_both_talk,Polk County,156,139,89.1025641025641,True
+2012,psa_both_talk,Nearby counties,149,138,92.61744966442953,True
+2012,psa_both_talk,Other metro counties,389,356,91.51670951156812,True
+2012,psa_both_talk,Iowa overall,1454,1316,90.5089408528198,True
+2013,breast,Polk County,289,0,0.0,False
+2013,breast,Nearby counties,256,0,0.0,False
+2013,breast,Other metro counties,632,0,0.0,False
+2013,breast,Iowa overall,2466,0,0.0,False
+2013,cervical,Polk County,0,0,,False
+2013,cervical,Nearby counties,0,0,,False
+2013,cervical,Other metro counties,0,0,,False
+2013,cervical,Iowa overall,0,0,,False
+2013,psa,Polk County,172,0,0.0,False
+2013,psa,Nearby counties,188,0,0.0,False
+2013,psa,Other metro counties,400,0,0.0,False
+2013,psa,Iowa overall,1632,0,0.0,False
+2013,crc,Polk County,471,0,0.0,False
+2013,crc,Nearby counties,459,0,0.0,False
+2013,crc,Other metro counties,1055,0,0.0,False
+2013,crc,Iowa overall,4220,0,0.0,False
+2013,crc_all,Polk County,471,0,0.0,False
+2013,crc_all,Nearby counties,459,0,0.0,False
+2013,crc_all,Other metro counties,1055,0,0.0,False
+2013,crc_all,Iowa overall,4220,0,0.0,False
+2013,cervical_hpv,Polk County,0,0,,False
+2013,cervical_hpv,Nearby counties,0,0,,False
+2013,cervical_hpv,Other metro counties,0,0,,False
+2013,cervical_hpv,Iowa overall,0,0,,False
+2013,psa_recommended,Polk County,172,0,0.0,False
+2013,psa_recommended,Nearby counties,188,0,0.0,False
+2013,psa_recommended,Other metro counties,400,0,0.0,False
+2013,psa_recommended,Iowa overall,1632,0,0.0,False
+2013,psa_both_talk,Polk County,172,0,0.0,False
+2013,psa_both_talk,Nearby counties,188,0,0.0,False
+2013,psa_both_talk,Other metro counties,400,0,0.0,False
+2013,psa_both_talk,Iowa overall,1632,0,0.0,False
+2014,breast,Polk County,267,254,95.1310861423221,True
+2014,breast,Nearby counties,221,209,94.57013574660634,True
+2014,breast,Other metro counties,626,593,94.72843450479233,True
+2014,breast,Iowa overall,2376,2228,93.77104377104376,True
+2014,cervical,Polk County,262,259,98.85496183206106,True
+2014,cervical,Nearby counties,232,230,99.13793103448276,True
+2014,cervical,Other metro counties,594,591,99.4949494949495,True
+2014,cervical,Iowa overall,2161,2147,99.3521517815826,True
+2014,psa,Polk County,204,175,85.7843137254902,True
+2014,psa,Nearby counties,194,180,92.78350515463917,True
+2014,psa,Other metro counties,440,398,90.45454545454545,True
+2014,psa,Iowa overall,1779,1591,89.43226531759416,True
+2014,crc,Polk County,478,445,93.09623430962343,True
+2014,crc,Nearby counties,424,395,93.16037735849056,True
+2014,crc,Other metro counties,1089,1020,93.66391184573003,True
+2014,crc,Iowa overall,4274,3966,92.79363593823116,True
+2014,crc_all,Polk County,478,0,0.0,False
+2014,crc_all,Nearby counties,424,0,0.0,False
+2014,crc_all,Other metro counties,1089,0,0.0,False
+2014,crc_all,Iowa overall,4274,0,0.0,False
+2014,cervical_hpv,Polk County,262,0,0.0,False
+2014,cervical_hpv,Nearby counties,232,0,0.0,False
+2014,cervical_hpv,Other metro counties,594,0,0.0,False
+2014,cervical_hpv,Iowa overall,2161,0,0.0,False
+2014,psa_recommended,Polk County,204,180,88.23529411764706,True
+2014,psa_recommended,Nearby counties,194,183,94.3298969072165,True
+2014,psa_recommended,Other metro counties,440,407,92.5,True
+2014,psa_recommended,Iowa overall,1779,1614,90.72512647554807,True
+2014,psa_both_talk,Polk County,204,182,89.2156862745098,True
+2014,psa_both_talk,Nearby counties,194,168,86.5979381443299,True
+2014,psa_both_talk,Other metro counties,440,413,93.86363636363636,True
+2014,psa_both_talk,Iowa overall,1779,1605,90.21922428330522,True
+2015,breast,Polk County,222,0,0.0,False
+2015,breast,Nearby counties,171,0,0.0,False
+2015,breast,Other metro counties,469,0,0.0,False
+2015,breast,Iowa overall,1857,0,0.0,False
+2015,cervical,Polk County,0,0,,False
+2015,cervical,Nearby counties,0,0,,False
+2015,cervical,Other metro counties,0,0,,False
+2015,cervical,Iowa overall,0,0,,False
+2015,psa,Polk County,156,0,0.0,False
+2015,psa,Nearby counties,152,0,0.0,False
+2015,psa,Other metro counties,330,0,0.0,False
+2015,psa,Iowa overall,1405,0,0.0,False
+2015,crc,Polk County,385,0,0.0,False
+2015,crc,Nearby counties,337,0,0.0,False
+2015,crc,Other metro counties,816,0,0.0,False
+2015,crc,Iowa overall,3360,0,0.0,False
+2015,crc_all,Polk County,385,0,0.0,False
+2015,crc_all,Nearby counties,337,0,0.0,False
+2015,crc_all,Other metro counties,816,0,0.0,False
+2015,crc_all,Iowa overall,3360,0,0.0,False
+2015,cervical_hpv,Polk County,0,0,,False
+2015,cervical_hpv,Nearby counties,0,0,,False
+2015,cervical_hpv,Other metro counties,0,0,,False
+2015,cervical_hpv,Iowa overall,0,0,,False
+2015,psa_recommended,Polk County,156,0,0.0,False
+2015,psa_recommended,Nearby counties,152,0,0.0,False
+2015,psa_recommended,Other metro counties,330,0,0.0,False
+2015,psa_recommended,Iowa overall,1405,0,0.0,False
+2015,psa_both_talk,Polk County,156,0,0.0,False
+2015,psa_both_talk,Nearby counties,152,0,0.0,False
+2015,psa_both_talk,Other metro counties,330,0,0.0,False
+2015,psa_both_talk,Iowa overall,1405,0,0.0,False
+2016,breast,Polk County,274,250,91.24087591240875,True
+2016,breast,Nearby counties,193,185,95.85492227979275,True
+2016,breast,Other metro counties,447,429,95.97315436241611,True
+2016,breast,Iowa overall,2030,1925,94.82758620689656,True
+2016,cervical,Polk County,242,240,99.17355371900827,True
+2016,cervical,Nearby counties,206,204,99.02912621359224,True
+2016,cervical,Other metro counties,453,448,98.8962472406181,True
+2016,cervical,Iowa overall,1803,1778,98.61342207432058,True
+2016,psa,Polk County,200,168,84.0,True
+2016,psa,Nearby counties,159,148,93.08176100628931,True
+2016,psa,Other metro counties,391,354,90.53708439897699,True
+2016,psa,Iowa overall,1669,1497,89.69442780107849,True
+2016,crc,Polk County,485,443,91.34020618556701,True
+2016,crc,Nearby counties,359,336,93.59331476323119,True
+2016,crc,Other metro counties,867,820,94.57900807381776,True
+2016,crc,Iowa overall,3803,3545,93.21588219826452,True
+2016,crc_all,Polk County,485,0,0.0,False
+2016,crc_all,Nearby counties,359,0,0.0,False
+2016,crc_all,Other metro counties,867,0,0.0,False
+2016,crc_all,Iowa overall,3803,0,0.0,False
+2016,cervical_hpv,Polk County,242,0,0.0,False
+2016,cervical_hpv,Nearby counties,206,0,0.0,False
+2016,cervical_hpv,Other metro counties,453,0,0.0,False
+2016,cervical_hpv,Iowa overall,1803,0,0.0,False
+2016,psa_recommended,Polk County,200,175,87.5,True
+2016,psa_recommended,Nearby counties,159,151,94.96855345911949,True
+2016,psa_recommended,Other metro counties,391,354,90.53708439897699,True
+2016,psa_recommended,Iowa overall,1669,1521,91.13241461953265,True
+2016,psa_both_talk,Polk County,200,175,87.5,True
+2016,psa_both_talk,Nearby counties,159,147,92.45283018867924,True
+2016,psa_both_talk,Other metro counties,391,361,92.32736572890026,True
+2016,psa_both_talk,Iowa overall,1669,1504,90.11384062312762,True
+2017,breast,Polk County,272,0,0.0,False
+2017,breast,Nearby counties,182,0,0.0,False
+2017,breast,Other metro counties,512,0,0.0,False
+2017,breast,Iowa overall,2014,0,0.0,False
+2017,cervical,Polk County,0,0,,False
+2017,cervical,Nearby counties,0,0,,False
+2017,cervical,Other metro counties,0,0,,False
+2017,cervical,Iowa overall,0,0,,False
+2017,psa,Polk County,190,0,0.0,False
+2017,psa,Nearby counties,173,0,0.0,False
+2017,psa,Other metro counties,424,0,0.0,False
+2017,psa,Iowa overall,1741,0,0.0,False
+2017,crc,Polk County,476,0,0.0,False
+2017,crc,Nearby counties,369,0,0.0,False
+2017,crc,Other metro counties,957,0,0.0,False
+2017,crc,Iowa overall,3873,0,0.0,False
+2017,crc_all,Polk County,476,0,0.0,False
+2017,crc_all,Nearby counties,369,0,0.0,False
+2017,crc_all,Other metro counties,957,0,0.0,False
+2017,crc_all,Iowa overall,3873,0,0.0,False
+2017,cervical_hpv,Polk County,0,0,,False
+2017,cervical_hpv,Nearby counties,0,0,,False
+2017,cervical_hpv,Other metro counties,0,0,,False
+2017,cervical_hpv,Iowa overall,0,0,,False
+2017,psa_recommended,Polk County,190,0,0.0,False
+2017,psa_recommended,Nearby counties,173,0,0.0,False
+2017,psa_recommended,Other metro counties,424,0,0.0,False
+2017,psa_recommended,Iowa overall,1741,0,0.0,False
+2017,psa_both_talk,Polk County,190,0,0.0,False
+2017,psa_both_talk,Nearby counties,173,0,0.0,False
+2017,psa_both_talk,Other metro counties,424,0,0.0,False
+2017,psa_both_talk,Iowa overall,1741,0,0.0,False
+2018,breast,Polk County,280,263,93.92857142857143,True
+2018,breast,Nearby counties,216,211,97.68518518518519,True
+2018,breast,Other metro counties,540,513,95.0,True
+2018,breast,Iowa overall,2317,2195,94.73457056538628,True
+2018,cervical,Polk County,315,311,98.73015873015873,True
+2018,cervical,Nearby counties,234,232,99.14529914529915,True
+2018,cervical,Other metro counties,609,598,98.19376026272577,True
+2018,cervical,Iowa overall,2330,2301,98.75536480686695,True
+2018,psa,Polk County,228,204,89.47368421052632,True
+2018,psa,Nearby counties,211,192,90.99526066350711,True
+2018,psa,Other metro counties,461,410,88.93709327548807,True
+2018,psa,Iowa overall,2053,1846,89.9171943497321,True
+2018,crc,Polk County,520,492,94.61538461538461,True
+2018,crc,Nearby counties,442,416,94.11764705882354,True
+2018,crc,Other metro counties,1040,979,94.13461538461539,True
+2018,crc,Iowa overall,4510,4251,94.25720620842571,True
+2018,crc_all,Polk County,520,0,0.0,False
+2018,crc_all,Nearby counties,442,0,0.0,False
+2018,crc_all,Other metro counties,1040,0,0.0,False
+2018,crc_all,Iowa overall,4510,0,0.0,False
+2018,cervical_hpv,Polk County,315,303,96.19047619047619,True
+2018,cervical_hpv,Nearby counties,234,221,94.44444444444444,True
+2018,cervical_hpv,Other metro counties,609,579,95.07389162561576,True
+2018,cervical_hpv,Iowa overall,2330,2207,94.72103004291846,True
+2018,psa_recommended,Polk County,228,214,93.85964912280701,True
+2018,psa_recommended,Nearby counties,211,197,93.36492890995261,True
+2018,psa_recommended,Other metro counties,461,420,91.1062906724512,True
+2018,psa_recommended,Iowa overall,2053,1895,92.30394544568924,True
+2018,psa_both_talk,Polk County,228,215,94.29824561403508,True
+2018,psa_both_talk,Nearby counties,211,199,94.31279620853081,True
+2018,psa_both_talk,Other metro counties,461,424,91.97396963123644,True
+2018,psa_both_talk,Iowa overall,2053,1921,93.57038480272772,True
+2019,breast,Polk County,295,0,0.0,False
+2019,breast,Nearby counties,225,0,0.0,False
+2019,breast,Other metro counties,614,0,0.0,False
+2019,breast,Iowa overall,2573,0,0.0,False
+2019,cervical,Polk County,0,0,,False
+2019,cervical,Nearby counties,0,0,,False
+2019,cervical,Other metro counties,0,0,,False
+2019,cervical,Iowa overall,0,0,,False
+2019,psa,Polk County,224,0,0.0,False
+2019,psa,Nearby counties,188,0,0.0,False
+2019,psa,Other metro counties,515,0,0.0,False
+2019,psa,Iowa overall,2093,0,0.0,False
+2019,crc,Polk County,532,0,0.0,False
+2019,crc,Nearby counties,427,0,0.0,False
+2019,crc,Other metro counties,1157,0,0.0,False
+2019,crc,Iowa overall,4806,0,0.0,False
+2019,crc_all,Polk County,532,0,0.0,False
+2019,crc_all,Nearby counties,427,0,0.0,False
+2019,crc_all,Other metro counties,1157,0,0.0,False
+2019,crc_all,Iowa overall,4806,0,0.0,False
+2019,cervical_hpv,Polk County,0,0,,False
+2019,cervical_hpv,Nearby counties,0,0,,False
+2019,cervical_hpv,Other metro counties,0,0,,False
+2019,cervical_hpv,Iowa overall,0,0,,False
+2019,psa_recommended,Polk County,224,0,0.0,False
+2019,psa_recommended,Nearby counties,188,0,0.0,False
+2019,psa_recommended,Other metro counties,515,0,0.0,False
+2019,psa_recommended,Iowa overall,2093,0,0.0,False
+2019,psa_both_talk,Polk County,224,0,0.0,False
+2019,psa_both_talk,Nearby counties,188,0,0.0,False
+2019,psa_both_talk,Other metro counties,515,0,0.0,False
+2019,psa_both_talk,Iowa overall,2093,0,0.0,False
+2020,breast,Polk County,238,220,92.43697478991596,True
+2020,breast,Nearby counties,162,155,95.67901234567901,True
+2020,breast,Other metro counties,675,636,94.22222222222223,True
+2020,breast,Iowa overall,2421,2278,94.09334985543164,True
+2020,cervical,Polk County,234,226,96.58119658119658,True
+2020,cervical,Nearby counties,202,198,98.01980198019803,True
+2020,cervical,Other metro counties,723,716,99.03181189488244,True
+2020,cervical,Iowa overall,2342,2300,98.2066609735269,True
+2020,psa,Polk County,184,158,85.8695652173913,True
+2020,psa,Nearby counties,143,124,86.7132867132867,True
+2020,psa,Other metro counties,602,526,87.37541528239203,True
+2020,psa,Iowa overall,2158,1899,87.99814643188137,True
+2020,crc,Polk County,436,397,91.05504587155963,True
+2020,crc,Nearby counties,313,288,92.01277955271566,True
+2020,crc,Other metro counties,1310,1209,92.29007633587786,True
+2020,crc,Iowa overall,4707,4329,91.96940726577438,True
+2020,crc_all,Polk County,436,396,90.8256880733945,True
+2020,crc_all,Nearby counties,313,287,91.69329073482429,True
+2020,crc_all,Other metro counties,1310,1205,91.98473282442748,True
+2020,crc_all,Iowa overall,4707,4311,91.58699808795411,True
+2020,cervical_hpv,Polk County,234,210,89.74358974358974,True
+2020,cervical_hpv,Nearby counties,202,184,91.08910891089108,True
+2020,cervical_hpv,Other metro counties,723,683,94.46749654218534,True
+2020,cervical_hpv,Iowa overall,2342,2169,92.61315115286081,True
+2020,psa_recommended,Polk County,184,164,89.1304347826087,True
+2020,psa_recommended,Nearby counties,143,125,87.41258741258741,True
+2020,psa_recommended,Other metro counties,602,533,88.53820598006645,True
+2020,psa_recommended,Iowa overall,2158,1925,89.20296570898981,True
+2020,psa_both_talk,Polk County,184,167,90.76086956521739,True
+2020,psa_both_talk,Nearby counties,143,123,86.01398601398601,True
+2020,psa_both_talk,Other metro counties,602,543,90.19933554817275,True
+2020,psa_both_talk,Iowa overall,2158,1952,90.45412418906395,True
+2021,breast,Polk County,224,0,0.0,False
+2021,breast,Nearby counties,188,0,0.0,False
+2021,breast,Other metro counties,608,0,0.0,False
+2021,breast,Iowa overall,2260,0,0.0,False
+2021,cervical,Polk County,0,0,,False
+2021,cervical,Nearby counties,0,0,,False
+2021,cervical,Other metro counties,0,0,,False
+2021,cervical,Iowa overall,0,0,,False
+2021,psa,Polk County,181,0,0.0,False
+2021,psa,Nearby counties,130,0,0.0,False
+2021,psa,Other metro counties,590,0,0.0,False
+2021,psa,Iowa overall,2146,0,0.0,False
+2021,crc,Polk County,417,0,0.0,False
+2021,crc,Nearby counties,325,0,0.0,False
+2021,crc,Other metro counties,1240,0,0.0,False
+2021,crc,Iowa overall,4549,0,0.0,False
+2021,crc_all,Polk County,417,0,0.0,False
+2021,crc_all,Nearby counties,325,0,0.0,False
+2021,crc_all,Other metro counties,1240,0,0.0,False
+2021,crc_all,Iowa overall,4549,0,0.0,False
+2021,cervical_hpv,Polk County,0,0,,False
+2021,cervical_hpv,Nearby counties,0,0,,False
+2021,cervical_hpv,Other metro counties,0,0,,False
+2021,cervical_hpv,Iowa overall,0,0,,False
+2021,psa_recommended,Polk County,181,0,0.0,False
+2021,psa_recommended,Nearby counties,130,0,0.0,False
+2021,psa_recommended,Other metro counties,590,0,0.0,False
+2021,psa_recommended,Iowa overall,2146,0,0.0,False
+2021,psa_both_talk,Polk County,181,0,0.0,False
+2021,psa_both_talk,Nearby counties,130,0,0.0,False
+2021,psa_both_talk,Other metro counties,590,0,0.0,False
+2021,psa_both_talk,Iowa overall,2146,0,0.0,False
+2022,breast,Polk County,167,161,96.40718562874251,True
+2022,breast,Nearby counties,123,116,94.3089430894309,True
+2022,breast,Other metro counties,666,636,95.49549549549549,True
+2022,breast,Iowa overall,2117,2009,94.89844119036373,True
+2022,cervical,Polk County,215,196,91.16279069767442,True
+2022,cervical,Nearby counties,136,128,94.11764705882354,True
+2022,cervical,Other metro counties,745,678,91.00671140939598,True
+2022,cervical,Iowa overall,2088,1919,91.90613026819923,True
+2022,psa,Polk County,156,0,0.0,False
+2022,psa,Nearby counties,143,0,0.0,False
+2022,psa,Other metro counties,594,0,0.0,False
+2022,psa,Iowa overall,1962,0,0.0,False
+2022,crc,Polk County,335,317,94.6268656716418,True
+2022,crc,Nearby counties,276,253,91.66666666666667,True
+2022,crc,Other metro counties,1311,1224,93.36384439359267,True
+2022,crc,Iowa overall,4252,3954,92.99153339604892,True
+2022,crc_all,Polk County,335,317,94.6268656716418,True
+2022,crc_all,Nearby counties,276,253,91.66666666666667,True
+2022,crc_all,Other metro counties,1311,1223,93.28756674294432,True
+2022,crc_all,Iowa overall,4252,3949,92.87394167450611,True
+2022,cervical_hpv,Polk County,215,192,89.30232558139535,True
+2022,cervical_hpv,Nearby counties,136,120,88.23529411764706,True
+2022,cervical_hpv,Other metro counties,745,647,86.84563758389261,True
+2022,cervical_hpv,Iowa overall,2088,1819,87.11685823754789,True
+2022,psa_recommended,Polk County,156,0,0.0,False
+2022,psa_recommended,Nearby counties,143,0,0.0,False
+2022,psa_recommended,Other metro counties,594,0,0.0,False
+2022,psa_recommended,Iowa overall,1962,0,0.0,False
+2022,psa_both_talk,Polk County,156,0,0.0,False
+2022,psa_both_talk,Nearby counties,143,0,0.0,False
+2022,psa_both_talk,Other metro counties,594,0,0.0,False
+2022,psa_both_talk,Iowa overall,1962,0,0.0,False
+2023,breast,Polk County,240,0,0.0,False
+2023,breast,Nearby counties,156,0,0.0,False
+2023,breast,Other metro counties,610,0,0.0,False
+2023,breast,Iowa overall,2008,0,0.0,False
+2023,cervical,Polk County,0,0,,False
+2023,cervical,Nearby counties,0,0,,False
+2023,cervical,Other metro counties,0,0,,False
+2023,cervical,Iowa overall,0,0,,False
+2023,psa,Polk County,203,0,0.0,False
+2023,psa,Nearby counties,143,0,0.0,False
+2023,psa,Other metro counties,507,0,0.0,False
+2023,psa,Iowa overall,1800,0,0.0,False
+2023,crc,Polk County,458,0,0.0,False
+2023,crc,Nearby counties,308,0,0.0,False
+2023,crc,Other metro counties,1156,0,0.0,False
+2023,crc,Iowa overall,3962,0,0.0,False
+2023,crc_all,Polk County,458,0,0.0,False
+2023,crc_all,Nearby counties,308,0,0.0,False
+2023,crc_all,Other metro counties,1156,0,0.0,False
+2023,crc_all,Iowa overall,3962,0,0.0,False
+2023,cervical_hpv,Polk County,0,0,,False
+2023,cervical_hpv,Nearby counties,0,0,,False
+2023,cervical_hpv,Other metro counties,0,0,,False
+2023,cervical_hpv,Iowa overall,0,0,,False
+2023,psa_recommended,Polk County,203,0,0.0,False
+2023,psa_recommended,Nearby counties,143,0,0.0,False
+2023,psa_recommended,Other metro counties,507,0,0.0,False
+2023,psa_recommended,Iowa overall,1800,0,0.0,False
+2023,psa_both_talk,Polk County,203,0,0.0,False
+2023,psa_both_talk,Nearby counties,143,0,0.0,False
+2023,psa_both_talk,Other metro counties,507,0,0.0,False
+2023,psa_both_talk,Iowa overall,1800,0,0.0,False
+2024,breast,Polk County,234,229,97.86324786324786,True
+2024,breast,Nearby counties,159,153,96.22641509433963,True
+2024,breast,Other metro counties,587,565,96.25212947189097,True
+2024,breast,Iowa overall,1911,1829,95.70905285190999,True
+2024,cervical,Polk County,351,337,96.01139601139602,True
+2024,cervical,Nearby counties,159,152,95.59748427672956,True
+2024,cervical,Other metro counties,669,653,97.60837070254111,True
+2024,cervical,Iowa overall,2036,1968,96.66011787819254,True
+2024,psa,Polk County,252,0,0.0,False
+2024,psa,Nearby counties,130,0,0.0,False
+2024,psa,Other metro counties,471,0,0.0,False
+2024,psa,Iowa overall,1746,0,0.0,False
+2024,crc,Polk County,508,480,94.48818897637796,True
+2024,crc,Nearby counties,303,287,94.71947194719472,True
+2024,crc,Other metro counties,1107,1050,94.8509485094851,True
+2024,crc,Iowa overall,3826,3617,94.53737584945112,True
+2024,crc_all,Polk County,508,479,94.29133858267717,True
+2024,crc_all,Nearby counties,303,286,94.38943894389439,True
+2024,crc_all,Other metro counties,1107,1051,94.9412827461608,True
+2024,crc_all,Iowa overall,3826,3613,94.43282801881861,True
+2024,cervical_hpv,Polk County,351,319,90.88319088319088,True
+2024,cervical_hpv,Nearby counties,159,145,91.19496855345912,True
+2024,cervical_hpv,Other metro counties,669,621,92.82511210762331,True
+2024,cervical_hpv,Iowa overall,2036,1877,92.19056974459725,True
+2024,psa_recommended,Polk County,252,0,0.0,False
+2024,psa_recommended,Nearby counties,130,0,0.0,False
+2024,psa_recommended,Other metro counties,471,0,0.0,False
+2024,psa_recommended,Iowa overall,1746,0,0.0,False
+2024,psa_both_talk,Polk County,252,0,0.0,False
+2024,psa_both_talk,Nearby counties,130,0,0.0,False
+2024,psa_both_talk,Other metro counties,471,0,0.0,False
+2024,psa_both_talk,Iowa overall,1746,0,0.0,False
+2025,breast,Polk County,182,0,0.0,False
+2025,breast,Nearby counties,183,0,0.0,False
+2025,breast,Other metro counties,395,0,0.0,False
+2025,breast,Iowa overall,1754,0,0.0,False
+2025,cervical,Polk County,0,0,,False
+2025,cervical,Nearby counties,0,0,,False
+2025,cervical,Other metro counties,0,0,,False
+2025,cervical,Iowa overall,0,0,,False
+2025,psa,Polk County,189,0,0.0,False
+2025,psa,Nearby counties,149,0,0.0,False
+2025,psa,Other metro counties,439,0,0.0,False
+2025,psa,Iowa overall,1667,0,0.0,False
+2025,crc,Polk County,384,0,0.0,False
+2025,crc,Nearby counties,344,0,0.0,False
+2025,crc,Other metro counties,872,0,0.0,False
+2025,crc,Iowa overall,3565,0,0.0,False
+2025,crc_all,Polk County,384,0,0.0,False
+2025,crc_all,Nearby counties,344,0,0.0,False
+2025,crc_all,Other metro counties,872,0,0.0,False
+2025,crc_all,Iowa overall,3565,0,0.0,False
+2025,cervical_hpv,Polk County,0,0,,False
+2025,cervical_hpv,Nearby counties,0,0,,False
+2025,cervical_hpv,Other metro counties,0,0,,False
+2025,cervical_hpv,Iowa overall,0,0,,False
+2025,psa_recommended,Polk County,189,0,0.0,False
+2025,psa_recommended,Nearby counties,149,0,0.0,False
+2025,psa_recommended,Other metro counties,439,0,0.0,False
+2025,psa_recommended,Iowa overall,1667,0,0.0,False
+2025,psa_both_talk,Polk County,189,0,0.0,False
+2025,psa_both_talk,Nearby counties,149,0,0.0,False
+2025,psa_both_talk,Other metro counties,439,0,0.0,False
+2025,psa_both_talk,Iowa overall,1667,0,0.0,False

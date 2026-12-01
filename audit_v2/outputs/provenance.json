@@ -1,0 +1,85 @@
+{
+  "source_repository": "jsemprini/polk-brfss-test",
+  "source_commit": "b504a8979ef87bc128c07adb03f4cadcb2c29eea",
+  "test_v1_commit": "77759d6b9fb110f7acd79a972f85a48686f37e61",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "inputs": [
+    {
+      "name": "iadata11_main.csv",
+      "bytes": 8767751,
+      "sha256": "7dc5dbe2ecd76e4bcc6e9f4f7d7a0c2cfa6f6cd3fc7eeb02ecce353b5f382f90"
+    },
+    {
+      "name": "iadata12_main.csv",
+      "bytes": 7949898,
+      "sha256": "aab30d4fc680883a53b26cfdd7d999d2f044fb26895826c36d3a075d8e8289b2"
+    },
+    {
+      "name": "iadata13_main.csv",
+      "bytes": 10145788,
+      "sha256": "df4361e142d4f2937b69c4e4e33754856e97ea22370ef87f0532d1eba5e83fe5"
+    },
+    {
+      "name": "iadata14_main.csv",
+      "bytes": 8268970,
+      "sha256": "a947acf53f15045e69ce5c0dc03ca556417b433be42ca4006c8d35e852184c07"
+    },
+    {
+      "name": "iadata15_main.csv",
+      "bytes": 6993927,
+      "sha256": "049085bde65c48266ad7e314ea8f4da83488b3232dfe9222fd37adfb3fea6920"
+    },
+    {
+      "name": "iadata16_main.csv",
+      "bytes": 6673286,
+      "sha256": "6ff05f8d446034e6e4b0d2a317146aba4b7d916a2d91cd7834f3871297207993"
+    },
+    {
+      "name": "iadata17_main.csv",
+      "bytes": 9067993,
+      "sha256": "7b94d30f42912b672f38fde2913a9581342b8613f19acc04837b5e796c3ba0fe"
+    },
+    {
+      "name": "iadata18_main.csv",
+      "bytes": 9876608,
+      "sha256": "391d5c3fbc033587a772f51dde099a144efbbbb8993db4047d228ccf1d79539a"
+    },
+    {
+      "name": "iadata19_main.csv",
+      "bytes": 13871901,
+      "sha256": "ce9be8e1c4a8a92bdb7d6236e677d95173dee95990c41aa4ad96defd7b32d701"
+    },
+    {
+      "name": "iadata20_main.csv",
+      "bytes": 13404118,
+      "sha256": "d17e8c99c1324e249bb143fa8d7830c5b64d64ee95653495d8935b6b4ab1f71b"
+    },
+    {
+      "name": "iadata21_main.csv",
+      "bytes": 10070181,
+      "sha256": "eb85ee62fbfb7e70d2b09166d38c1d41547724818bb05007a64632065fc62beb"
+    },
+    {
+      "name": "iadata22_main.csv",
+      "bytes": 9384006,
+      "sha256": "aaf9b992326e43d65a3217641e463a788b8a0eff167def791d7ed071debedb9e"
+    },
+    {
+      "name": "iadata23_main.csv",
+      "bytes": 9922235,
+      "sha256": "c30b7871dff83387e8f8aba55a6daf0659dbcb3f819e156f27cd446f9a1f6362"
+    },
+    {
+      "name": "iadata24_main.csv",
+      "bytes": 8762023,
+      "sha256": "2eb22ed77b7fa33ed48c8fa55319584be38ca7ef863653d90f5beef383d56dde"
+    },
+    {
+      "name": "iadata25_main.csv",
+      "bytes": 7987118,
+      "sha256": "22339cc073cedea05bd62fec715370cdfe4f8ab0217da88ad9d14ba7a10f6cbb"
+    }
+  ]
+}
