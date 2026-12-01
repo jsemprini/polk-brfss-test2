@@ -1,4 +1,4 @@
 # polk-brfss-test2
-Stand alone webpage for Polk County smoking analysis.
+Stand alone webpage for Polk County cancer screening analysis.
 
-Original data and analysis: https://github.com/jsemprini/polk-brfss-test
+Raw data for analysis: https://github.com/jsemprini/polk-brfss-test
