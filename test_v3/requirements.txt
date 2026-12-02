@@ -1,0 +1,9 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+scipy>=1.10
+ipython>=8.0
+nbformat>=5.7
+nbclient>=0.8
+# Optional cross-check of the variance estimator (archived upstream; used only in validation, not in the notebook path)
+# samplics==0.6.0
