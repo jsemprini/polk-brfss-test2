@@ -1,0 +1,223 @@
+{
+  "retrieved_utc": "2026-12-02",
+  "target_input_commit": "7c810daf80a3d798da95f7317809e3ce0d943dd9",
+  "service": "https://arcgisproxy01.imsweb.com/arcgis/rest/services/Public_SAE/BRFSS_RY2025/MapServer",
+  "files": [
+    {
+      "path": "sources/nci/table_190.json",
+      "url": "https://arcgisproxy01.imsweb.com/arcgis/rest/services/Public_SAE/BRFSS_RY2025/MapServer/190/query?f=json&where=FIPSN%3D19153&outFields=%2A&returnGeometry=false",
+      "sha256": "eef890345622ef7f3d1e1d24f63b46ba18201f77e0a691270efe55609880c524",
+      "note": "County response filtered to FIPS 19153 from original State_AB=IA query"
+    },
+    {
+      "path": "sources/nci/table_191.json",
+      "url": "https://arcgisproxy01.imsweb.com/arcgis/rest/services/Public_SAE/BRFSS_RY2025/MapServer/191/query?f=json&where=FIPSN%3D19153&outFields=%2A&returnGeometry=false",
+      "sha256": "c71414151500c4ec165f606f947c8099c8c9a8dfadcbe120ce6b8d25c09d9d1d",
+      "note": "County response filtered to FIPS 19153 from original State_AB=IA query"
+    },
+    {
+      "path": "sources/nci/table_3.json",
+      "url": "https://arcgisproxy01.imsweb.com/arcgis/rest/services/Public_SAE/BRFSS_RY2025/MapServer/3/query?f=json&where=FIPSN%3D19153&outFields=%2A&returnGeometry=false",
+      "sha256": "4840fdc8f7e9be35e32c6b4937ad635d14e8c2d24e694cb97708240be5312956",
+      "note": "County response filtered to FIPS 19153 from original State_AB=IA query"
+    },
+    {
+      "path": "sources/nci/table_4.json",
+      "url": "https://arcgisproxy01.imsweb.com/arcgis/rest/services/Public_SAE/BRFSS_RY2025/MapServer/4/query?f=json&where=FIPSN%3D19153&outFields=%2A&returnGeometry=false",
+      "sha256": "597ff83d7a8c66a4f0f4c76528aedb6e15f96f9054bb72fb756d542443520797",
+      "note": "County response filtered to FIPS 19153 from original State_AB=IA query"
+    },
+    {
+      "path": "sources/nci/table_6.json",
+      "url": "https://arcgisproxy01.imsweb.com/arcgis/rest/services/Public_SAE/BRFSS_RY2025/MapServer/6/query?f=json&where=FIPSN%3D19153&outFields=%2A&returnGeometry=false",
+      "sha256": "8b1f22399740c6b27bdd334f866c0ce7e7eb5b0c0cbe52594ec2c1cb1056b575",
+      "note": "County response filtered to FIPS 19153 from original State_AB=IA query"
+    },
+    {
+      "path": "sources/nci/table_200.json",
+      "url": "https://arcgisproxy01.imsweb.com/arcgis/rest/services/Public_SAE/BRFSS_RY2025/MapServer/200/query?f=json&where=tbl_STATE_AB%3D%27IA%27&outFields=%2A&returnGeometry=false",
+      "sha256": "3172c53b57463e7f7d894b5697af371c6287fa55455188788fcb803cb17c74c6",
+      "note": "Original Iowa response"
+    },
+    {
+      "path": "sources/nci/table_201.json",
+      "url": "https://arcgisproxy01.imsweb.com/arcgis/rest/services/Public_SAE/BRFSS_RY2025/MapServer/201/query?f=json&where=tbl_STATE_AB%3D%27IA%27&outFields=%2A&returnGeometry=false",
+      "sha256": "0d9331ace9bfe952d0aa19c6f3092c5e99684e3c743c46d6c1f38b42caf97a46",
+      "note": "Original Iowa response"
+    },
+    {
+      "path": "sources/nci/table_204.json",
+      "url": "https://arcgisproxy01.imsweb.com/arcgis/rest/services/Public_SAE/BRFSS_RY2025/MapServer/204/query?f=json&where=tbl_STATE_AB%3D%27IA%27&outFields=%2A&returnGeometry=false",
+      "sha256": "97c08da37d98029238f2770197fe0be52577233a20cdfc9e5475c6caff1069e4",
+      "note": "Original Iowa response"
+    },
+    {
+      "path": "sources/nci/table_207.json",
+      "url": "https://arcgisproxy01.imsweb.com/arcgis/rest/services/Public_SAE/BRFSS_RY2025/MapServer/207/query?f=json&where=tbl_STATE_AB%3D%27IA%27&outFields=%2A&returnGeometry=false",
+      "sha256": "8c5ce3f027b02b81d2a602b2d25cda5c202a3e2fe2033a3bbcac4474bf9f8361",
+      "note": "Original Iowa response"
+    },
+    {
+      "path": "sources/nci/table_213.json",
+      "url": "https://arcgisproxy01.imsweb.com/arcgis/rest/services/Public_SAE/BRFSS_RY2025/MapServer/213/query?f=json&where=tbl_STATE_AB%3D%27IA%27&outFields=%2A&returnGeometry=false",
+      "sha256": "97d31c09eb650ac03d3f5b7c509eb9e31dabc025987e537e995ad8434f886fa5",
+      "note": "Original Iowa response"
+    },
+    {
+      "path": "sources/nci/mammography.txt",
+      "url": "https://sae.cancer.gov/nhis-brfss/estimates/mammography.html",
+      "sha256": "c2d0f2a2abab0fe3de8a2301f145a4a476ed1b0f50f1ac9d2907795accd75da3",
+      "note": "Visible-text snapshot; scripts/styles removed"
+    },
+    {
+      "path": "sources/nci/pap-smear.txt",
+      "url": "https://sae.cancer.gov/nhis-brfss/estimates/pap-smear.html",
+      "sha256": "2c00ea05000896ec9d528a219a93977b6343338a639c77efd0c8c8bb0980076c",
+      "note": "Visible-text snapshot; scripts/styles removed"
+    },
+    {
+      "path": "sources/nci/fobt.txt",
+      "url": "https://sae.cancer.gov/nhis-brfss/estimates/fobt.html",
+      "sha256": "6f26eaa8da76a49d16025eb92e592ec61700d5862ea6ceafce44487bbf3af2af",
+      "note": "Visible-text snapshot; scripts/styles removed"
+    },
+    {
+      "path": "sources/nci/colonoscopy.txt",
+      "url": "https://sae.cancer.gov/nhis-brfss/estimates/colonoscopy.html",
+      "sha256": "a45841ae35368a0adad688c47bd24032c7a384a0bcc5c7a312d89948a73eb935",
+      "note": "Visible-text snapshot; scripts/styles removed"
+    },
+    {
+      "path": "sources/nci/endoscopy.txt",
+      "url": "https://sae.cancer.gov/nhis-brfss/estimates/endoscopy.html",
+      "sha256": "3490d9aeb56c984cd62a9eab9251f920c32df3afb109589201936f291fa71451",
+      "note": "Visible-text snapshot; scripts/styles removed"
+    },
+    {
+      "path": "sources/nci/crc.txt",
+      "url": "https://sae.cancer.gov/nhis-brfss/estimates/crc.html",
+      "sha256": "6e98e0ecd47702ae6b4a102c74358f2b96742e61a176b79dc4a6ac2ca26b2807",
+      "note": "Visible-text snapshot; scripts/styles removed"
+    },
+    {
+      "path": "sources/nci/guidance-sufficient-crc.txt",
+      "url": "https://sae.cancer.gov/nhis-brfss/estimates/guidance-sufficient-crc.html",
+      "sha256": "a73c8aa8b600e32927da62d78cf8219e7687428cd6b12df13d3839ddc7a5f84d",
+      "note": "Visible-text snapshot; scripts/styles removed"
+    },
+    {
+      "path": "sources/nci/psa.txt",
+      "url": "https://sae.cancer.gov/nhis-brfss/estimates/psa.html",
+      "sha256": "48d00d86666564469946b401b037ecf980ff0a04fd3115347623cafc90028670",
+      "note": "Visible-text snapshot; scripts/styles removed"
+    },
+    {
+      "path": "sources/nci/methodology.txt",
+      "url": "https://sae.cancer.gov/nhis-brfss/methodology.html",
+      "sha256": "c615ce904ea48c91977166b7570f29903879f337e0b206eeb0d33ec4100a5aea",
+      "note": "Visible-text snapshot; scripts/styles removed"
+    },
+    {
+      "path": "sources/nci/faqs.txt",
+      "url": "https://sae.cancer.gov/nhis-brfss/faqs.html",
+      "sha256": "c1e836d1f7ea5d61e7cfb74ac5ecc8a620285f7e345e2115f64576a5ada0310c",
+      "note": "Visible-text snapshot; scripts/styles removed"
+    },
+    {
+      "path": "sources/nci/scp_mammo40.csv",
+      "url": "https://statecancerprofiles.cancer.gov/risk/index.php?statefips=19&topic=women&risk=v06&sex=2&race=00&type=risk&datatype=1&output=1",
+      "sha256": "d2d3765a390d2be8a2054a9838047d184a715f2ac576cccf048d9cdae6909403",
+      "note": "Independent NCI linked export"
+    },
+    {
+      "path": "sources/nci/scp_mammo5074.csv",
+      "url": "https://statecancerprofiles.cancer.gov/risk/index.php?statefips=19&topic=women&risk=v05&sex=2&race=00&type=risk&datatype=1&output=1",
+      "sha256": "aad6bf160020299b7c5acb2aa0f53568fab961fee50a09cc023c18f3558b0c25",
+      "note": "Independent NCI linked export"
+    },
+    {
+      "path": "sources/nci/scp_pap.csv",
+      "url": "https://statecancerprofiles.cancer.gov/risk/index.php?statefips=19&topic=women&risk=v17&sex=2&race=00&type=risk&datatype=1&output=1",
+      "sha256": "f815a1d6f6a3559dc85918d972178b11685cf9be60b109c93e7b39e41bdd28b0",
+      "note": "Independent NCI linked export"
+    },
+    {
+      "path": "sources/nci/scp_colon.csv",
+      "url": "https://statecancerprofiles.cancer.gov/risk/index.php?statefips=19&topic=colorec&risk=v302&sex=0&race=00&type=risk&datatype=1&output=1",
+      "sha256": "b394c6fb2fc75fb0602f02435d616688fbaf5c0e806da441e126dfea64704c28",
+      "note": "Independent NCI linked export"
+    },
+    {
+      "path": "sources/nci/scp_crc.csv",
+      "url": "https://statecancerprofiles.cancer.gov/risk/index.php?statefips=19&topic=colorec&risk=v303&sex=0&race=00&type=risk&datatype=1&output=1",
+      "sha256": "b2ac82211bde7a4df0f412baabc6cc12c94822b97a6c4e4df49994076b07bfd7",
+      "note": "Independent NCI linked export"
+    },
+    {
+      "path": "reference_v3/analysis_tables.py",
+      "url": "https://github.com/jsemprini/polk-brfss-test2/tree/7c810daf80a3d798da95f7317809e3ce0d943dd9",
+      "sha256": "2bcc1ffabfe37954f64a92b36c42a4553ae03be6539ca69d91d1283e04bae35f",
+      "note": "Archived implementation/input table; no changes"
+    },
+    {
+      "path": "reference_v3/county_crosswalk.py",
+      "url": "https://github.com/jsemprini/polk-brfss-test2/tree/7c810daf80a3d798da95f7317809e3ce0d943dd9",
+      "sha256": "b7496afaa1d5aa00e17e88950b5154217183a6dd23c8db270511875eff94fcc9",
+      "note": "Archived implementation/input table; no changes"
+    },
+    {
+      "path": "reference_v3/estimates_long.csv",
+      "url": "https://github.com/jsemprini/polk-brfss-test2/tree/7c810daf80a3d798da95f7317809e3ce0d943dd9",
+      "sha256": "f3f961cb73978dfe319e3b393fe072b2e7adccaebcc57b14b30cea386582b37f",
+      "note": "Archived implementation/input table; no changes"
+    },
+    {
+      "path": "reference_v3/harmonize_screening.py",
+      "url": "https://github.com/jsemprini/polk-brfss-test2/tree/7c810daf80a3d798da95f7317809e3ce0d943dd9",
+      "sha256": "c1d6161049d9745c0944858372fb0c6000b0b2a48165371de1156607038b71ca",
+      "note": "Archived implementation/input table; no changes"
+    },
+    {
+      "path": "reference_v3/screening_config.py",
+      "url": "https://github.com/jsemprini/polk-brfss-test2/tree/7c810daf80a3d798da95f7317809e3ce0d943dd9",
+      "sha256": "ee0dce515497d7635b1d247991b0cbf6a73135b121c0da4ea5aef9de4ddfb50a",
+      "note": "Archived implementation/input table; no changes"
+    },
+    {
+      "path": "reference_v3/survey_estimates.py",
+      "url": "https://github.com/jsemprini/polk-brfss-test2/tree/7c810daf80a3d798da95f7317809e3ce0d943dd9",
+      "sha256": "244843a0b100f09e965cff29a64d68475efa3f49313dff1d680c9a711cf9f4e0",
+      "note": "Archived implementation/input table; no changes"
+    },
+    {
+      "path": "reference_v4/analysis.py",
+      "url": "https://github.com/jsemprini/polk-brfss-test2/tree/7c810daf80a3d798da95f7317809e3ce0d943dd9",
+      "sha256": "00d7defbde02b441a649d781e45b14b5ce90609d1513a501575a479f00c4f58c",
+      "note": "Archived implementation/input table; no changes"
+    },
+    {
+      "path": "reference_v4/county_crosswalk.py",
+      "url": "https://github.com/jsemprini/polk-brfss-test2/tree/7c810daf80a3d798da95f7317809e3ce0d943dd9",
+      "sha256": "db41343588dd55125a988d7cc686ffa18bdef90a8b3b40cc5f9def6e5e4c5ce8",
+      "note": "Archived implementation/input table; no changes"
+    },
+    {
+      "path": "reference_v4/expected_estimates.csv",
+      "url": "https://github.com/jsemprini/polk-brfss-test2/tree/7c810daf80a3d798da95f7317809e3ce0d943dd9",
+      "sha256": "0a0eb097799f6c98be60796e5e802d25b419c89a93c5b19d2bd5fdfb2d1d66cc",
+      "note": "Archived implementation/input table; no changes"
+    },
+    {
+      "path": "reference_v4/reference_v2/provenance.json",
+      "url": "https://github.com/jsemprini/polk-brfss-test2/tree/7c810daf80a3d798da95f7317809e3ce0d943dd9",
+      "sha256": "75a44e3724f8da5dec52a3420cb51bc621ef2ff58d94b07c80d456fe5aa04bdb",
+      "note": "Raw CSV checksums inherited from v4"
+    },
+    {
+      "path": "sources/nci/scp_fobt.csv",
+      "url": "https://statecancerprofiles.cancer.gov/risk/index.php?statefips=19&topic=colorec&risk=v304&sex=0&race=00&type=risk&datatype=1&output=1",
+      "sha256": "6b358c37b82d54ee48a8871a8101073a8e02104d381c8b103424ed875aceb6a4",
+      "note": "Independent NCI linked export; dynamic menu calls risk v304 ever FOBT, but actual modeled export is annual FOBT/no colonoscopy"
+    }
+  ]
+}

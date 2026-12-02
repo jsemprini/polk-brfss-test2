@@ -1,0 +1,119 @@
+Screening and Risk Factors Report for Iowa by County
+(2021-2023 County Level Modeled Estimates Combining BRFSS & NHIS)
+
+"Home-based FOBT in the Past Year, No Colonoscopy in Past 10 Years, Ages 50-75(6)"
+"All Races (includes Hispanic), Both Sexes, Ages 50-75"
+
+Sorted by Model-Based Percent
+
+County,FIPS,"Model-Based Percent(3)","Lower 95% Confidence Interval","Upper 95% Confidence Interval"
+"Adair County",19001,0.5 ,0.0, 2.5
+"Lyon County",19119,0.9 ,0.0, 3.8
+"Audubon County",19009,1.0 ,0.0, 4.3
+"Delaware County",19055,1.1 ,0.0, 4.4
+"Hardin County",19083,1.1 ,0.0, 4.4
+"Fremont County",19071,1.2 ,0.0, 5.0
+"Van Buren County",19177,1.2 ,0.0, 4.9
+"Worth County",19195,1.2 ,0.0, 4.8
+"Ringgold County",19159,1.3 ,0.0, 5.3
+"Des Moines County",19057,1.4 ,0.0, 4.9
+"Hancock County",19081,1.4 ,0.0, 5.7
+"Wright County",19197,1.4 ,0.0, 5.5
+"Pocahontas County",19151,1.5 ,0.0, 5.7
+"Dickinson County",19059,1.6 ,0.0, 5.5
+"Mitchell County",19131,1.6 ,0.0, 6.1
+"Warren County",19181,1.6 ,0.0, 5.6
+"Wayne County",19185,1.7 ,0.0, 6.3
+"Adams County",19003,1.8 ,0.0, 6.9
+"Carroll County",19027,1.8 ,0.0, 6.2
+"Monroe County",19135,1.9 ,0.0, 6.9
+"Davis County",19051,2.1 ,0.0, 7.0
+"Howard County",19089,2.1 ,0.1, 6.1
+"Jasper County",19099,2.1 ,0.0, 6.6
+"Cass County",19029,2.2 ,0.1, 6.1
+"Buchanan County",19019,2.3 ,0.3, 6.0
+"Calhoun County",19025,2.3 ,0.0, 7.1
+"Floyd County",19067,2.4 ,0.1, 6.8
+"Palo Alto County",19147,2.4 ,0.1, 7.3
+"Winnebago County",19189,2.4 ,0.1, 7.1
+"Crawford County",19047,2.5 ,0.2, 6.4
+"Decatur County",19053,2.5 ,0.1, 7.0
+"Jefferson County",19101,2.5 ,0.0, 7.7
+"Ida County",19093,2.6 ,0.0, 8.1
+"Montgomery County",19137,2.7 ,0.0, 8.2
+"Sac County",19161,2.7 ,0.1, 7.9
+"Madison County",19121,2.8 ,0.1, 7.8
+"Mills County",19129,2.8 ,0.1, 8.4
+"Emmet County",19063,2.9 ,0.1, 8.4
+"Appanoose County",19007,3.1 ,0.1, 9.2
+"Woodbury County",19193,3.1 ,1.0, 6.8
+"Buena Vista County",19021,3.4 ,0.5, 8.1
+"Benton County",19011,3.5 ,0.3, 8.7
+"Franklin County",19069,3.5 ,0.1, 9.8
+"Osceola County",19143,3.5 ,0.1, 9.9
+"Sioux County",19167,3.5 ,0.7, 7.7
+"Butler County",19023,3.6 ,0.5, 8.7
+"Cedar County",19031,3.7 ,0.3, 9.6
+"Tama County",19171,3.8 ,0.3, 9.9
+"Winneshiek County",19191,3.8 ,0.4, 9.3
+"Dallas County",19049,3.9 ,0.7, 8.7
+"Guthrie County",19077,3.9 ,0.3, 10.0
+"Mahaska County",19123,3.9 ,0.4, 9.6
+"Shelby County",19165,4.2 ,0.4, 10.5
+"Taylor County",19173,4.3 ,0.3, 11.6
+"Lee County",19111,4.5 ,1.2, 9.0
+"Fayette County",19065,4.7 ,0.8, 10.6
+"Jackson County",19097,4.8 ,0.7, 11.3
+"Clayton County",19043,4.9 ,0.8, 11.2
+"Kossuth County",19109,4.9 ,0.9, 11.2
+"Linn County",19113,4.9 ,1.7, 9.7
+"Marshall County",19127,4.9 ,1.8, 9.7
+"Johnson County",19103,5.0 ,1.7, 10.0
+"Chickasaw County",19037,5.1 ,0.7, 12.0
+"Monona County",19133,5.1 ,0.6, 12.4
+"Cerro Gordo County",19033,5.2 ,1.6, 10.5
+"Clay County",19041,5.3 ,0.9, 11.8
+"Henry County",19087,5.3 ,0.8, 12.5
+"Scott County",19163,5.3 ,2.2, 9.7
+"Poweshiek County",19157,5.4 ,0.8, 12.5
+"Black Hawk County",19013,5.5 ,2.7, 9.7
+"Cherokee County",19035,5.5 ,0.6, 13.6
+"Clinton County",19045,5.5 ,1.2, 11.9
+"Polk County",19153,5.5 ,2.8, 9.0
+"Greene County",19073,5.7 ,0.8, 13.2
+"Jones County",19105,5.8 ,1.2, 12.5
+"Keokuk County",19107,5.8 ,0.9, 13.1
+"Muscatine County",19139,5.8 ,1.5, 12.3
+"Union County",19175,5.8 ,0.9, 13.1
+"Grundy County",19075,5.9 ,1.0, 13.3
+"Harrison County",19085,6.0 ,1.2, 12.9
+"Bremer County",19017,6.2 ,1.7, 12.7
+"Clarke County",19039,6.2 ,1.2, 13.7
+"Plymouth County",19149,6.2 ,1.8, 12.6
+"Page County",19145,6.3 ,1.2, 13.8
+"Iowa County",19095,6.4 ,1.2, 14.0
+"Lucas County",19117,6.4 ,0.9, 14.7
+"Webster County",19187,6.4 ,1.3, 13.6
+"Allamakee County",19005,6.5 ,1.1, 14.3
+"Boone County",19015,6.6 ,1.2, 14.3
+"Humboldt County",19091,6.6 ,1.3, 14.3
+"Story County",19169,6.9 ,2.1, 13.5
+"Wapello County",19179,6.9 ,1.6, 14.4
+"Hamilton County",19079,7.0 ,1.1, 15.6
+"Dubuque County",19061,7.1 ,3.3, 12.2
+"O'Brien County",19141,7.1 ,1.7, 14.6
+"Louisa County",19115,7.3 ,1.6, 15.3
+"Washington County",19183,7.3 ,1.5, 16.0
+"Pottawattamie County",19155,8.3 ,3.7, 14.6
+"Marion County",19125,9.4 ,2.8, 18.0
+
+
+Notes:
+
+Created by statecancerprofiles.cancer.gov on 12/01/2026 10:18 pm.
+
+"(3) Estimates are based on a statistical model which combines information from the Behavioral Risk Factor Surveillance System and the National Health Interview Survey to correct for nonresponse and undercoverage bias and are enhanced in small areas by borrowing information from similar areas across the nation. For more information, visit sae.cancer.gov [ https://sae.cancer.gov/ ]."
+
+"(6) For home-based FOBT, a person aged 50-75 must have reported having at least one FOBT using a home test kit in his/her life, excluding those who had a colonoscopy within the past 10 years. Furthermore, he/she should have had the most recent one within the past year by the time of interview."
+
+"Data for United States does not include Puerto Rico."

@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-12-02T03:24:04.237390+00:00",
+  "source_data_commit": "b504a8979ef87bc128c07adb03f4cadcb2c29eea",
+  "target_input_commit": "7c810daf80a3d798da95f7317809e3ce0d943dd9",
+  "python": "3.12.16",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "n_respondents": 124819,
+  "nci_comparison_rows": 40,
+  "validation": "v3 and v4 primary estimates, denominators, SE and CI reproduced to <1e-10; 18 NCI values independently cross-checked"
+}

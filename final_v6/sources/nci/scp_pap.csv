@@ -1,0 +1,117 @@
+Screening and Risk Factors Report for Iowa by County
+(2021-2023 County Level Modeled Estimates Combining BRFSS & NHIS)
+
+Pap Test in Past 3 Years
+"All Races (includes Hispanic), Female, Ages 21-65"
+
+Sorted by Model-Based Percent
+
+County,FIPS,"Model-Based Percent(3)","Lower 95% Confidence Interval","Upper 95% Confidence Interval"
+"Lee County",19111,49.2 ,34.7, 63.9
+"Polk County",19153,51.7 ,48.0, 55.3
+"Adair County",19001,54.2 ,35.1, 72.7
+"Osceola County",19143,57.0 ,31.3, 81.8
+"Marshall County",19127,57.9 ,35.9, 80.6
+"Hancock County",19081,59.8 ,35.0, 82.9
+"Crawford County",19047,60.2 ,37.9, 81.8
+"Clarke County",19039,60.3 ,35.5, 83.3
+"Van Buren County",19177,61.3 ,38.3, 82.9
+"Kossuth County",19109,61.6 ,37.3, 84.2
+"Dickinson County",19059,61.9 ,36.3, 85.2
+"Lucas County",19117,62.0 ,35.6, 85.6
+"O'Brien County",19141,62.1 ,39.2, 83.8
+"Pottawattamie County",19155,62.3 ,40.9, 83.3
+"Black Hawk County",19013,63.2 ,43.5, 83.3
+"Cass County",19029,63.3 ,46.9, 79.0
+"Sioux County",19167,63.5 ,41.5, 84.7
+"Muscatine County",19139,63.9 ,41.6, 84.8
+"Dubuque County",19061,64.1 ,51.0, 76.9
+"Hamilton County",19079,64.1 ,39.5, 86.6
+"Carroll County",19027,64.3 ,40.6, 86.2
+"Warren County",19181,64.3 ,42.5, 84.2
+"Des Moines County",19057,64.5 ,43.2, 84.9
+"Appanoose County",19007,64.7 ,40.6, 86.8
+"Keokuk County",19107,64.7 ,39.8, 86.7
+"Iowa County",19095,64.8 ,41.4, 86.2
+"Louisa County",19115,65.1 ,40.8, 86.8
+"Winnebago County",19189,65.4 ,41.2, 87.1
+"Johnson County",19103,65.6 ,47.1, 84.1
+"Woodbury County",19193,65.8 ,46.8, 84.9
+"Wright County",19197,65.8 ,42.5, 86.6
+"Howard County",19089,66.1 ,41.7, 87.8
+"Marion County",19125,66.2 ,42.6, 87.3
+"Dallas County",19049,66.3 ,47.8, 83.9
+"Tama County",19171,66.4 ,44.1, 86.8
+"Palo Alto County",19147,66.5 ,42.0, 88.1
+"Boone County",19015,66.6 ,43.1, 87.9
+"Jefferson County",19101,67.0 ,43.7, 87.6
+"Fremont County",19071,67.1 ,42.7, 88.4
+"Hardin County",19083,67.1 ,42.4, 88.4
+"Monona County",19133,67.3 ,43.7, 88.1
+"Lyon County",19119,67.4 ,43.1, 88.9
+"Clayton County",19043,67.5 ,45.2, 87.5
+"Wayne County",19185,67.6 ,44.2, 88.1
+"Buena Vista County",19021,67.7 ,45.7, 87.7
+"Floyd County",19067,68.4 ,44.3, 88.8
+"Greene County",19073,68.6 ,44.6, 89.5
+"Mahaska County",19123,68.9 ,46.3, 88.9
+"Wapello County",19179,69.0 ,48.8, 87.7
+"Henry County",19087,69.1 ,46.0, 89.1
+"Clinton County",19045,69.3 ,47.9, 88.5
+"Fayette County",19065,69.3 ,47.5, 88.8
+"Harrison County",19085,69.4 ,45.8, 89.7
+"Story County",19169,69.4 ,50.0, 87.3
+"Webster County",19187,69.5 ,48.1, 88.6
+"Montgomery County",19137,69.6 ,46.1, 89.9
+"Franklin County",19069,70.1 ,47.7, 89.5
+"Ida County",19093,70.1 ,47.2, 89.8
+"Jasper County",19099,70.3 ,48.0, 89.9
+"Buchanan County",19019,70.7 ,48.1, 90.1
+"Cherokee County",19035,70.8 ,48.9, 90.0
+"Davis County",19051,70.8 ,47.4, 90.9
+"Jones County",19105,70.8 ,49.3, 89.6
+"Audubon County",19009,71.0 ,48.0, 90.5
+"Decatur County",19053,71.1 ,48.0, 90.5
+"Monroe County",19135,71.2 ,46.6, 91.4
+"Taylor County",19173,71.3 ,47.6, 91.1
+"Plymouth County",19149,71.6 ,49.7, 90.5
+"Emmet County",19063,72.5 ,50.5, 91.0
+"Worth County",19195,72.5 ,49.2, 92.1
+"Page County",19145,72.6 ,50.5, 91.3
+"Delaware County",19055,72.7 ,49.6, 92.0
+"Mitchell County",19131,72.7 ,48.8, 92.1
+"Poweshiek County",19157,72.8 ,51.0, 91.3
+"Cerro Gordo County",19033,72.9 ,52.8, 90.6
+"Clay County",19041,73.2 ,52.8, 91.2
+"Shelby County",19165,73.5 ,50.9, 92.1
+"Adams County",19003,73.6 ,48.5, 93.4
+"Sac County",19161,73.7 ,51.4, 92.3
+"Linn County",19113,74.4 ,56.4, 91.1
+"Pocahontas County",19151,74.5 ,52.8, 92.4
+"Allamakee County",19005,74.6 ,54.2, 92.1
+"Cedar County",19031,74.6 ,52.9, 92.8
+"Union County",19175,74.6 ,52.0, 92.9
+"Madison County",19121,74.9 ,56.0, 91.2
+"Mills County",19129,75.0 ,53.3, 93.0
+"Washington County",19183,75.0 ,54.0, 92.7
+"Ringgold County",19159,75.1 ,53.2, 93.3
+"Bremer County",19017,75.6 ,54.4, 93.2
+"Jackson County",19097,76.2 ,55.9, 93.2
+"Humboldt County",19091,76.7 ,55.9, 93.6
+"Butler County",19023,77.3 ,57.3, 93.7
+"Winneshiek County",19191,77.4 ,58.2, 93.7
+"Guthrie County",19077,78.4 ,58.1, 94.6
+"Chickasaw County",19037,79.3 ,59.7, 94.8
+"Benton County",19011,80.2 ,61.7, 95.0
+"Grundy County",19075,80.5 ,61.3, 95.7
+"Scott County",19163,81.1 ,68.9, 91.5
+"Calhoun County",19025,82.5 ,63.8, 96.6
+
+
+Notes:
+
+Created by statecancerprofiles.cancer.gov on 12/01/2026 9:17 pm.
+
+"(3) Estimates are based on a statistical model which combines information from the Behavioral Risk Factor Surveillance System and the National Health Interview Survey to correct for nonresponse and undercoverage bias and are enhanced in small areas by borrowing information from similar areas across the nation. For more information, visit sae.cancer.gov [ https://sae.cancer.gov/ ]."
+
+"Data for United States does not include Puerto Rico."

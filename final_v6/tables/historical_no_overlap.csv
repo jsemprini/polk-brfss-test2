@@ -1,0 +1,9 @@
+period,geo,measure,label,nci_pct,nci_lcl,nci_ucl,table_id,field,source_file,audit_status
+2004-2007,Polk County,endoscopy,"Ever endoscopy, ages 50+",48.29,37.47,59.11,190,Endo_Both,sources/nci/table_190.json,No temporal overlap: local files start 2011; NCI measure stops 2010
+2004-2007,Polk County,crc_ever,"CRC test ever / FOBT 2y, ages 50+",63.19,52.87,73.51,190,CRC_Both,sources/nci/table_190.json,No temporal overlap: local files start 2011; NCI measure stops 2010
+2004-2007,Iowa overall,endoscopy,"Ever endoscopy, ages 50+",52.0,45.2,58.8,200,Endo_Both,sources/nci/table_200.json,No temporal overlap: local files start 2011; NCI measure stops 2010
+2004-2007,Iowa overall,crc_ever,"CRC test ever / FOBT 2y, ages 50+",59.2,51.9,66.6,200,CRC_Both,sources/nci/table_200.json,No temporal overlap: local files start 2011; NCI measure stops 2010
+2008-2010,Polk County,endoscopy,"Ever endoscopy, ages 50+",68.97,60.27,77.67,191,Endo_Both,sources/nci/table_191.json,No temporal overlap: local files start 2011; NCI measure stops 2010
+2008-2010,Polk County,crc_ever,"CRC test ever / FOBT 2y, ages 50+",73.63,65.14,82.12,191,CRC_Both,sources/nci/table_191.json,No temporal overlap: local files start 2011; NCI measure stops 2010
+2008-2010,Iowa overall,endoscopy,"Ever endoscopy, ages 50+",62.4,57.4,67.5,201,Endo_Both,sources/nci/table_201.json,No temporal overlap: local files start 2011; NCI measure stops 2010
+2008-2010,Iowa overall,crc_ever,"CRC test ever / FOBT 2y, ages 50+",64.7,59.8,69.6,201,CRC_Both,sources/nci/table_201.json,No temporal overlap: local files start 2011; NCI measure stops 2010

@@ -1,0 +1,229 @@
+{
+  "displayFieldName": "County_Name",
+  "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "County_Name": "County_Name",
+    "State_Name": "State_Name",
+    "State_AB": "State_AB",
+    "County_State_Name": "County_State_Name",
+    "FIPSN": "FIPSN",
+    "FIPS": "FIPS",
+    "Mammo_Female_EstPct": "Mammo_Female_EstPct",
+    "Mammo_Female_LowCI": "Mammo_Female_LowCI",
+    "Mammo_Female_HiCI": "Mammo_Female_HiCI",
+    "Mammo5074_Female_EstPct": "Mammo5074_Female_EstPct",
+    "Mammo5074_Female_LowCI": "Mammo5074_Female_LowCI",
+    "Mammo5074_Female_HiCI": "Mammo5074_Female_HiCI",
+    "Pap_Female_EstPct": "Pap_Female_EstPct",
+    "Pap_Female_LowCI": "Pap_Female_LowCI",
+    "Pap_Female_HiCI": "Pap_Female_HiCI",
+    "Data_Year": "Data_Year",
+    "COL5075_Both_EstPct": "COL5075_Both_EstPct",
+    "COL5075_Both_LowCI": "COL5075_Both_LowCI",
+    "COL5075_Both_HiCI": "COL5075_Both_HiCI",
+    "COL10YR5075_Both_EstPct": "COL10YR5075_Both_EstPct",
+    "COL10YR5075_Both_LowCI": "COL10YR5075_Both_LowCI",
+    "COL10YR5075_Both_HiCI": "COL10YR5075_Both_HiCI",
+    "FOBT_Both_EstPct": "FOBT_Both_EstPct",
+    "FOBT_Both_LowCI": "FOBT_Both_LowCI",
+    "FOBT_Both_HiCI": "FOBT_Both_HiCI",
+    "PSA_Male_EstPct": "PSA_Male_EstPct",
+    "PSA_Male_LowCI": "PSA_Male_LowCI",
+    "PSA_Male_HiCI": "PSA_Male_HiCI",
+    "ID_Year": "ID_Year"
+  },
+  "fields": [
+    {
+      "name": "OBJECTID",
+      "type": "esriFieldTypeOID",
+      "alias": "OBJECTID"
+    },
+    {
+      "name": "County_Name",
+      "type": "esriFieldTypeString",
+      "alias": "County_Name",
+      "length": 8000
+    },
+    {
+      "name": "State_Name",
+      "type": "esriFieldTypeString",
+      "alias": "State_Name",
+      "length": 8000
+    },
+    {
+      "name": "State_AB",
+      "type": "esriFieldTypeString",
+      "alias": "State_AB",
+      "length": 8000
+    },
+    {
+      "name": "County_State_Name",
+      "type": "esriFieldTypeString",
+      "alias": "County_State_Name",
+      "length": 8000
+    },
+    {
+      "name": "FIPSN",
+      "type": "esriFieldTypeInteger",
+      "alias": "FIPSN"
+    },
+    {
+      "name": "FIPS",
+      "type": "esriFieldTypeInteger",
+      "alias": "FIPS"
+    },
+    {
+      "name": "Mammo_Female_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "Mammo_Female_EstPct"
+    },
+    {
+      "name": "Mammo_Female_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Mammo_Female_LowCI"
+    },
+    {
+      "name": "Mammo_Female_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Mammo_Female_HiCI"
+    },
+    {
+      "name": "Mammo5074_Female_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "Mammo5074_Female_EstPct"
+    },
+    {
+      "name": "Mammo5074_Female_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Mammo5074_Female_LowCI"
+    },
+    {
+      "name": "Mammo5074_Female_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Mammo5074_Female_HiCI"
+    },
+    {
+      "name": "Pap_Female_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "Pap_Female_EstPct"
+    },
+    {
+      "name": "Pap_Female_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Pap_Female_LowCI"
+    },
+    {
+      "name": "Pap_Female_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Pap_Female_HiCI"
+    },
+    {
+      "name": "Data_Year",
+      "type": "esriFieldTypeString",
+      "alias": "Data_Year",
+      "length": 8000
+    },
+    {
+      "name": "COL5075_Both_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "COL5075_Both_EstPct"
+    },
+    {
+      "name": "COL5075_Both_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "COL5075_Both_LowCI"
+    },
+    {
+      "name": "COL5075_Both_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "COL5075_Both_HiCI"
+    },
+    {
+      "name": "COL10YR5075_Both_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "COL10YR5075_Both_EstPct"
+    },
+    {
+      "name": "COL10YR5075_Both_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "COL10YR5075_Both_LowCI"
+    },
+    {
+      "name": "COL10YR5075_Both_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "COL10YR5075_Both_HiCI"
+    },
+    {
+      "name": "FOBT_Both_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "FOBT_Both_EstPct"
+    },
+    {
+      "name": "FOBT_Both_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "FOBT_Both_LowCI"
+    },
+    {
+      "name": "FOBT_Both_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "FOBT_Both_HiCI"
+    },
+    {
+      "name": "PSA_Male_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "PSA_Male_EstPct"
+    },
+    {
+      "name": "PSA_Male_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "PSA_Male_LowCI"
+    },
+    {
+      "name": "PSA_Male_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "PSA_Male_HiCI"
+    },
+    {
+      "name": "ID_Year",
+      "type": "esriFieldTypeString",
+      "alias": "ID_Year",
+      "length": 255
+    }
+  ],
+  "features": [
+    {
+      "attributes": {
+        "OBJECTID": 866,
+        "County_Name": "Polk County",
+        "State_Name": "Iowa",
+        "State_AB": "IA",
+        "County_State_Name": "Polk County, IA",
+        "FIPSN": 19153,
+        "FIPS": 19153,
+        "Mammo_Female_EstPct": 74,
+        "Mammo_Female_LowCI": 71.3,
+        "Mammo_Female_HiCI": 76.7,
+        "Mammo5074_Female_EstPct": 77.2,
+        "Mammo5074_Female_LowCI": 74.8,
+        "Mammo5074_Female_HiCI": 79.6,
+        "Pap_Female_EstPct": 84.5,
+        "Pap_Female_LowCI": 81.7,
+        "Pap_Female_HiCI": 87.3,
+        "Data_Year": "11_16",
+        "COL5075_Both_EstPct": 65.4,
+        "COL5075_Both_LowCI": 59.5,
+        "COL5075_Both_HiCI": 71.3,
+        "COL10YR5075_Both_EstPct": 64.5,
+        "COL10YR5075_Both_LowCI": 59.8,
+        "COL10YR5075_Both_HiCI": 69.2,
+        "FOBT_Both_EstPct": 3.8,
+        "FOBT_Both_LowCI": 2.5,
+        "FOBT_Both_HiCI": 5.5,
+        "PSA_Male_EstPct": 33.3,
+        "PSA_Male_LowCI": 23.1,
+        "PSA_Male_HiCI": 46,
+        "ID_Year": "19153_11_16"
+      }
+    }
+  ]
+}

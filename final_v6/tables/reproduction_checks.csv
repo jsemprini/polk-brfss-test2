@@ -1,0 +1,13 @@
+version,field,rows,max_absolute_difference
+v3,weighted_pct,160,1.4210854715202004e-14
+v3,se_pct,160,8.881784197001252e-16
+v3,lcl_pct,160,7.105427357601002e-15
+v3,ucl_pct,160,1.4210854715202004e-14
+v3,n_eligible,160,0.0
+v3,n_analysed,160,0.0
+v4,weighted_pct,160,1.4210854715202004e-14
+v4,se_pct,160,8.881784197001252e-16
+v4,lcl_pct,160,7.105427357601002e-15
+v4,ucl_pct,160,1.4210854715202004e-14
+v4,n_eligible,160,0.0
+v4,n_analysed,160,0.0

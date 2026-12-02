@@ -1,0 +1,12 @@
+{
+  "comparison_rows": 40,
+  "primary_rows_reproduced": 320,
+  "nci_independent_route_values": 18,
+  "word_numeric_rows_verified": 40,
+  "NCI_Audit_Report_pages": 9,
+  "One_Page_Brief_pages": 1,
+  "exact_notebook_code_cells_executed": 6,
+  "test_v5_tables_identical_to_v3": 3,
+  "python_syntax": "pass",
+  "report_pages_visually_inspected": 10
+}

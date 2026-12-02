@@ -1,0 +1,418 @@
+{
+  "displayFieldName": "County_Name",
+  "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "County_Name": "County_Name",
+    "State_Name": "State_Name",
+    "State_AB": "State_AB",
+    "County_State_Name": "County_State_Name",
+    "FIPSN": "FIPSN",
+    "fips": "fips",
+    "Mammo_Female_EstPct": "Mammo_Female_EstPct",
+    "Mammo_Female_LowCI": "Mammo_Female_LowCI",
+    "Mammo_Female_HiCI": "Mammo_Female_HiCI",
+    "Mammo5074_Female_EstPct": "Mammo5074_Female_EstPct",
+    "Mammo5074_Female_LowCI": "Mammo5074_Female_LowCI",
+    "Mammo5074_Female_HiCI": "Mammo5074_Female_HiCI",
+    "Pap_Female_EstPct": "Pap_Female_EstPct",
+    "Pap_Female_LowCI": "Pap_Female_LowCI",
+    "Pap_Female_HiCI": "Pap_Female_HiCI",
+    "FOBT_Both_EstPct": "FOBT_Both_EstPct",
+    "FOBT_Both_LowCI": "FOBT_Both_LowCI",
+    "FOBT_Both_HiCI": "FOBT_Both_HiCI",
+    "COL10YR5075_Both_EstPct": "COL10YR5075_Both_EstPct",
+    "COL10YR5075_Both_LowCI": "COL10YR5075_Both_LowCI",
+    "COL10YR5075_Both_HiCI": "COL10YR5075_Both_HiCI",
+    "COL5075_Both_EstPct": "COL5075_Both_EstPct",
+    "COL5075_Both_LowCI": "COL5075_Both_LowCI",
+    "COL5075_Both_HiCI": "COL5075_Both_HiCI",
+    "Current_Both_EstPct": "Current_Both_EstPct",
+    "Current_Both_LowCI": "Current_Both_LowCI",
+    "Current_Both_HiCI": "Current_Both_HiCI",
+    "Current_Male_EstPct": "Current_Male_EstPct",
+    "Current_Male_LowCI": "Current_Male_LowCI",
+    "Current_Male_HiCI": "Current_Male_HiCI",
+    "Current_Female_EstPct": "Current_Female_EstPct",
+    "Current_Female_LowCI": "Current_Female_LowCI",
+    "Current_Female_HiCI": "Current_Female_HiCI",
+    "Former_Both_EstPct": "Former_Both_EstPct",
+    "Former_Both_LowCI": "Former_Both_LowCI",
+    "Former_Both_HiCI": "Former_Both_HiCI",
+    "Former_Male_EstPct": "Former_Male_EstPct",
+    "Former_Male_LowCI": "Former_Male_LowCI",
+    "Former_Male_HiCI": "Former_Male_HiCI",
+    "Former_Female_EstPct": "Former_Female_EstPct",
+    "Former_Female_LowCI": "Former_Female_LowCI",
+    "Former_Female_HiCI": "Former_Female_HiCI",
+    "Former1y_Both_EstPct": "Former1y_Both_EstPct",
+    "Former1y_Both_LowCI": "Former1y_Both_LowCI",
+    "Former1y_Both_HiCI": "Former1y_Both_HiCI",
+    "Former1y_Male_EstPct": "Former1y_Male_EstPct",
+    "Former1y_Male_LowCI": "Former1y_Male_LowCI",
+    "Former1y_Male_HiCI": "Former1y_Male_HiCI",
+    "Former1y_Female_EstPct": "Former1y_Female_EstPct",
+    "Former1y_Female_LowCI": "Former1y_Female_LowCI",
+    "Former1y_Female_HiCI": "Former1y_Female_HiCI",
+    "Data_Year": "Data_Year",
+    "PSA_Male_EstPct": "PSA_Male_EstPct",
+    "PSA_Male_LowCI": "PSA_Male_LowCI",
+    "PSA_Male_HiCI": "PSA_Male_HiCI",
+    "ID_Year": "ID_Year"
+  },
+  "fields": [
+    {
+      "name": "OBJECTID",
+      "type": "esriFieldTypeOID",
+      "alias": "OBJECTID"
+    },
+    {
+      "name": "County_Name",
+      "type": "esriFieldTypeString",
+      "alias": "County_Name",
+      "length": 8000
+    },
+    {
+      "name": "State_Name",
+      "type": "esriFieldTypeString",
+      "alias": "State_Name",
+      "length": 8000
+    },
+    {
+      "name": "State_AB",
+      "type": "esriFieldTypeString",
+      "alias": "State_AB",
+      "length": 8000
+    },
+    {
+      "name": "County_State_Name",
+      "type": "esriFieldTypeString",
+      "alias": "County_State_Name",
+      "length": 8000
+    },
+    {
+      "name": "FIPSN",
+      "type": "esriFieldTypeInteger",
+      "alias": "FIPSN"
+    },
+    {
+      "name": "fips",
+      "type": "esriFieldTypeInteger",
+      "alias": "fips"
+    },
+    {
+      "name": "Mammo_Female_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "Mammo_Female_EstPct"
+    },
+    {
+      "name": "Mammo_Female_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Mammo_Female_LowCI"
+    },
+    {
+      "name": "Mammo_Female_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Mammo_Female_HiCI"
+    },
+    {
+      "name": "Mammo5074_Female_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "Mammo5074_Female_EstPct"
+    },
+    {
+      "name": "Mammo5074_Female_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Mammo5074_Female_LowCI"
+    },
+    {
+      "name": "Mammo5074_Female_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Mammo5074_Female_HiCI"
+    },
+    {
+      "name": "Pap_Female_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "Pap_Female_EstPct"
+    },
+    {
+      "name": "Pap_Female_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Pap_Female_LowCI"
+    },
+    {
+      "name": "Pap_Female_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Pap_Female_HiCI"
+    },
+    {
+      "name": "FOBT_Both_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "FOBT_Both_EstPct"
+    },
+    {
+      "name": "FOBT_Both_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "FOBT_Both_LowCI"
+    },
+    {
+      "name": "FOBT_Both_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "FOBT_Both_HiCI"
+    },
+    {
+      "name": "COL10YR5075_Both_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "COL10YR5075_Both_EstPct"
+    },
+    {
+      "name": "COL10YR5075_Both_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "COL10YR5075_Both_LowCI"
+    },
+    {
+      "name": "COL10YR5075_Both_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "COL10YR5075_Both_HiCI"
+    },
+    {
+      "name": "COL5075_Both_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "COL5075_Both_EstPct"
+    },
+    {
+      "name": "COL5075_Both_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "COL5075_Both_LowCI"
+    },
+    {
+      "name": "COL5075_Both_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "COL5075_Both_HiCI"
+    },
+    {
+      "name": "Current_Both_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "Current_Both_EstPct"
+    },
+    {
+      "name": "Current_Both_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Current_Both_LowCI"
+    },
+    {
+      "name": "Current_Both_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Current_Both_HiCI"
+    },
+    {
+      "name": "Current_Male_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "Current_Male_EstPct"
+    },
+    {
+      "name": "Current_Male_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Current_Male_LowCI"
+    },
+    {
+      "name": "Current_Male_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Current_Male_HiCI"
+    },
+    {
+      "name": "Current_Female_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "Current_Female_EstPct"
+    },
+    {
+      "name": "Current_Female_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Current_Female_LowCI"
+    },
+    {
+      "name": "Current_Female_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Current_Female_HiCI"
+    },
+    {
+      "name": "Former_Both_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "Former_Both_EstPct"
+    },
+    {
+      "name": "Former_Both_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Former_Both_LowCI"
+    },
+    {
+      "name": "Former_Both_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Former_Both_HiCI"
+    },
+    {
+      "name": "Former_Male_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "Former_Male_EstPct"
+    },
+    {
+      "name": "Former_Male_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Former_Male_LowCI"
+    },
+    {
+      "name": "Former_Male_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Former_Male_HiCI"
+    },
+    {
+      "name": "Former_Female_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "Former_Female_EstPct"
+    },
+    {
+      "name": "Former_Female_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Former_Female_LowCI"
+    },
+    {
+      "name": "Former_Female_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Former_Female_HiCI"
+    },
+    {
+      "name": "Former1y_Both_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "Former1y_Both_EstPct"
+    },
+    {
+      "name": "Former1y_Both_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Former1y_Both_LowCI"
+    },
+    {
+      "name": "Former1y_Both_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Former1y_Both_HiCI"
+    },
+    {
+      "name": "Former1y_Male_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "Former1y_Male_EstPct"
+    },
+    {
+      "name": "Former1y_Male_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Former1y_Male_LowCI"
+    },
+    {
+      "name": "Former1y_Male_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Former1y_Male_HiCI"
+    },
+    {
+      "name": "Former1y_Female_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "Former1y_Female_EstPct"
+    },
+    {
+      "name": "Former1y_Female_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Former1y_Female_LowCI"
+    },
+    {
+      "name": "Former1y_Female_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "Former1y_Female_HiCI"
+    },
+    {
+      "name": "Data_Year",
+      "type": "esriFieldTypeString",
+      "alias": "Data_Year",
+      "length": 8000
+    },
+    {
+      "name": "PSA_Male_EstPct",
+      "type": "esriFieldTypeDouble",
+      "alias": "PSA_Male_EstPct"
+    },
+    {
+      "name": "PSA_Male_LowCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "PSA_Male_LowCI"
+    },
+    {
+      "name": "PSA_Male_HiCI",
+      "type": "esriFieldTypeDouble",
+      "alias": "PSA_Male_HiCI"
+    },
+    {
+      "name": "ID_Year",
+      "type": "esriFieldTypeString",
+      "alias": "ID_Year",
+      "length": 255
+    }
+  ],
+  "features": [
+    {
+      "attributes": {
+        "OBJECTID": 866,
+        "County_Name": "Polk County",
+        "State_Name": "Iowa",
+        "State_AB": "IA",
+        "County_State_Name": "Polk County, IA",
+        "FIPSN": 19153,
+        "fips": 19153,
+        "Mammo_Female_EstPct": 66.2,
+        "Mammo_Female_LowCI": 57.9,
+        "Mammo_Female_HiCI": 74.2,
+        "Mammo5074_Female_EstPct": 78.4,
+        "Mammo5074_Female_LowCI": 78,
+        "Mammo5074_Female_HiCI": 78.8,
+        "Pap_Female_EstPct": 74.2,
+        "Pap_Female_LowCI": 66.1,
+        "Pap_Female_HiCI": 81.9,
+        "FOBT_Both_EstPct": 3.7,
+        "FOBT_Both_LowCI": 2.1,
+        "FOBT_Both_HiCI": 6.3,
+        "COL10YR5075_Both_EstPct": 66.6,
+        "COL10YR5075_Both_LowCI": 57.3,
+        "COL10YR5075_Both_HiCI": 76.1,
+        "COL5075_Both_EstPct": 68.3,
+        "COL5075_Both_LowCI": 58.8,
+        "COL5075_Both_HiCI": 77.9,
+        "Current_Both_EstPct": 14.8,
+        "Current_Both_LowCI": 12.1,
+        "Current_Both_HiCI": 17.9,
+        "Current_Male_EstPct": 15.9,
+        "Current_Male_LowCI": 12.2,
+        "Current_Male_HiCI": 20.2,
+        "Current_Female_EstPct": 15.5,
+        "Current_Female_LowCI": 13.3,
+        "Current_Female_HiCI": 17.8,
+        "Former_Both_EstPct": 19.4,
+        "Former_Both_LowCI": 17.7,
+        "Former_Both_HiCI": 21.2,
+        "Former_Male_EstPct": 18.3,
+        "Former_Male_LowCI": 17.9,
+        "Former_Male_HiCI": 18.7,
+        "Former_Female_EstPct": 17.8,
+        "Former_Female_LowCI": 14.9,
+        "Former_Female_HiCI": 21,
+        "Former1y_Both_EstPct": 20.8,
+        "Former1y_Both_LowCI": 17.6,
+        "Former1y_Both_HiCI": 24.4,
+        "Former1y_Male_EstPct": 23.9,
+        "Former1y_Male_LowCI": 20.1,
+        "Former1y_Male_HiCI": 28.2,
+        "Former1y_Female_EstPct": 17,
+        "Former1y_Female_LowCI": 13.2,
+        "Former1y_Female_HiCI": 21.7,
+        "Data_Year": "17_19",
+        "PSA_Male_EstPct": 24.4,
+        "PSA_Male_LowCI": 16.5,
+        "PSA_Male_HiCI": 33.7,
+        "ID_Year": "19153_17_19"
+      }
+    }
+  ]
+}

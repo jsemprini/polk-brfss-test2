@@ -1,0 +1,117 @@
+Screening and Risk Factors Report for Iowa by County
+(2021-2023 County Level Modeled Estimates Combining BRFSS & NHIS)
+
+Had Colonoscopy in Past 10 Years
+"All Races (includes Hispanic), Both Sexes, Ages 50-75"
+
+Sorted by Model-Based Percent
+
+County,FIPS,"Model-Based Percent(3)","Lower 95% Confidence Interval","Upper 95% Confidence Interval"
+"Wayne County",19185,54.5 ,37.8, 70.4
+"Franklin County",19069,54.7 ,38.2, 71.0
+"Ringgold County",19159,54.8 ,38.5, 70.9
+"Van Buren County",19177,55.3 ,40.5, 70.0
+"Jefferson County",19101,56.5 ,41.6, 71.6
+"Floyd County",19067,57.8 ,41.8, 73.4
+"Winneshiek County",19191,57.8 ,43.4, 72.3
+"Page County",19145,58.0 ,42.4, 73.2
+"Buena Vista County",19021,58.5 ,44.3, 72.7
+"Montgomery County",19137,58.5 ,42.9, 73.6
+"Mills County",19129,58.8 ,43.6, 73.7
+"Jasper County",19099,59.0 ,44.6, 72.9
+"Taylor County",19173,59.2 ,42.3, 75.7
+"Calhoun County",19025,59.6 ,42.7, 75.6
+"Webster County",19187,59.6 ,45.1, 73.9
+"Allamakee County",19005,59.9 ,44.7, 74.8
+"Jones County",19105,59.9 ,45.9, 73.8
+"Poweshiek County",19157,59.9 ,43.6, 75.2
+"Worth County",19195,59.9 ,44.4, 75.2
+"Boone County",19015,60.0 ,44.7, 74.8
+"Ida County",19093,60.1 ,44.3, 75.4
+"Keokuk County",19107,60.5 ,43.5, 76.8
+"Carroll County",19027,60.9 ,45.8, 75.6
+"Humboldt County",19091,60.9 ,45.0, 76.0
+"O'Brien County",19141,61.0 ,45.8, 75.6
+"Shelby County",19165,61.6 ,45.8, 76.7
+"Cass County",19029,61.7 ,50.4, 72.5
+"Cherokee County",19035,61.9 ,45.6, 77.2
+"Adams County",19003,62.2 ,43.7, 79.5
+"Iowa County",19095,62.4 ,47.7, 76.7
+"Dickinson County",19059,62.8 ,48.7, 76.5
+"Grundy County",19075,62.8 ,47.2, 77.7
+"Chickasaw County",19037,62.9 ,46.6, 78.0
+"Harrison County",19085,62.9 ,47.5, 77.6
+"Polk County",19153,62.9 ,55.7, 70.0
+"Clay County",19041,63.1 ,48.8, 77.0
+"Osceola County",19143,63.7 ,47.7, 78.7
+"Clinton County",19045,63.9 ,50.5, 77.0
+"Mitchell County",19131,63.9 ,47.4, 79.3
+"Audubon County",19009,64.0 ,48.1, 79.2
+"Jackson County",19097,64.5 ,50.1, 78.3
+"Hardin County",19083,64.6 ,49.3, 79.2
+"Pottawattamie County",19155,64.8 ,53.1, 76.8
+"Decatur County",19053,64.9 ,49.1, 79.5
+"Monroe County",19135,64.9 ,48.0, 80.4
+"Cedar County",19031,65.1 ,50.6, 78.8
+"Palo Alto County",19147,65.5 ,50.8, 79.5
+"Hancock County",19081,65.7 ,49.2, 80.7
+"Mahaska County",19123,65.7 ,51.2, 79.3
+"Howard County",19089,65.9 ,50.4, 80.3
+"Benton County",19011,66.0 ,51.8, 79.4
+"Buchanan County",19019,66.2 ,52.0, 79.7
+"Crawford County",19047,66.3 ,52.5, 79.6
+"Lee County",19111,66.3 ,56.1, 76.3
+"Lucas County",19117,66.3 ,50.3, 81.3
+"Muscatine County",19139,66.4 ,53.0, 79.3
+"Clayton County",19043,66.6 ,52.0, 80.3
+"Appanoose County",19007,66.7 ,51.5, 80.9
+"Woodbury County",19193,66.8 ,55.9, 78.0
+"Washington County",19183,66.9 ,52.0, 81.0
+"Hamilton County",19079,67.0 ,50.8, 81.7
+"Sioux County",19167,67.1 ,54.9, 79.2
+"Tama County",19171,67.1 ,53.3, 80.3
+"Butler County",19023,67.5 ,54.8, 79.7
+"Dallas County",19049,67.5 ,55.9, 78.9
+"Plymouth County",19149,67.5 ,54.3, 80.2
+"Bremer County",19017,67.6 ,54.7, 80.0
+"Fremont County",19071,67.6 ,51.7, 82.2
+"Des Moines County",19057,67.8 ,54.8, 80.3
+"Wright County",19197,67.8 ,52.8, 82.0
+"Clarke County",19039,67.9 ,52.7, 81.9
+"Wapello County",19179,67.9 ,54.2, 81.0
+"Linn County",19113,68.3 ,57.7, 79.2
+"Johnson County",19103,68.4 ,57.3, 79.6
+"Kossuth County",19109,68.4 ,53.9, 82.0
+"Marshall County",19127,68.5 ,56.8, 80.2
+"Marion County",19125,69.0 ,54.9, 82.2
+"Henry County",19087,69.5 ,54.6, 83.1
+"Delaware County",19055,69.8 ,55.4, 83.1
+"Madison County",19121,69.8 ,56.8, 81.9
+"Dubuque County",19061,70.0 ,61.3, 78.3
+"Adair County",19001,70.1 ,59.2, 80.3
+"Guthrie County",19077,70.2 ,56.0, 83.3
+"Black Hawk County",19013,70.4 ,60.4, 80.7
+"Warren County",19181,70.6 ,60.4, 80.1
+"Lyon County",19119,70.8 ,57.6, 83.2
+"Greene County",19073,71.0 ,56.2, 84.4
+"Cerro Gordo County",19033,71.5 ,59.7, 83.0
+"Union County",19175,71.5 ,58.2, 83.9
+"Louisa County",19115,71.8 ,57.8, 84.5
+"Davis County",19051,71.9 ,57.2, 85.3
+"Story County",19169,72.0 ,60.0, 83.2
+"Fayette County",19065,72.1 ,59.7, 83.9
+"Scott County",19163,72.4 ,64.7, 79.8
+"Emmet County",19063,72.8 ,57.9, 86.0
+"Monona County",19133,72.9 ,59.0, 85.6
+"Sac County",19161,72.9 ,58.1, 86.0
+"Pocahontas County",19151,77.0 ,62.3, 89.7
+"Winnebago County",19189,77.6 ,65.6, 88.5
+
+
+Notes:
+
+Created by statecancerprofiles.cancer.gov on 12/01/2026 9:17 pm.
+
+"(3) Estimates are based on a statistical model which combines information from the Behavioral Risk Factor Surveillance System and the National Health Interview Survey to correct for nonresponse and undercoverage bias and are enhanced in small areas by borrowing information from similar areas across the nation. For more information, visit sae.cancer.gov [ https://sae.cancer.gov/ ]."
+
+"Data for United States does not include Puerto Rico."
