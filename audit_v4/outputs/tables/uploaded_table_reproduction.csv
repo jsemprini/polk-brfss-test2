@@ -1,0 +1,12 @@
+table,rows,columns,status,rtol,atol
+coverage.csv,11,16,pass,1e-10,1e-10
+data_summary.csv,1,3,pass,1e-10,1e-10
+disparities_pooled.csv,192,12,pass,1e-10,1e-10
+estimates_long.csv,160,14,pass,1e-10,1e-10
+gap_change.csv,12,15,pass,1e-10,1e-10
+polk_vs_iowa_gap.csv,40,9,pass,1e-10,1e-10
+sensitivity_estimates.csv,1000,15,pass,1e-10,1e-10
+sensitivity_gap_conservative.csv,40,10,pass,1e-10,1e-10
+study_population.csv,7,13,pass,1e-10,1e-10
+trends.csv,24,8,pass,1e-10,1e-10
+trends_all_waves.csv,24,8,pass,1e-10,1e-10

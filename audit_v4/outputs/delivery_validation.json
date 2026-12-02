@@ -1,0 +1,160 @@
+{
+  "status": "pass",
+  "passed": 38,
+  "failed": 0,
+  "scope": "Focused numerical claims and invariants; not every source claim or analysis choice.",
+  "checks": [
+    {
+      "check": "All source respondents",
+      "pass": true
+    },
+    {
+      "check": "Screening-wave respondents",
+      "pass": true
+    },
+    {
+      "check": "Primary annual cells",
+      "pass": true
+    },
+    {
+      "check": "breastPolk County",
+      "pass": true
+    },
+    {
+      "check": "cervicalPolk County",
+      "pass": true
+    },
+    {
+      "check": "cervicalIowa overall",
+      "pass": true
+    },
+    {
+      "check": "cervical_hpvPolk County",
+      "pass": true
+    },
+    {
+      "check": "cervical_hpvIowa overall",
+      "pass": true
+    },
+    {
+      "check": "crcPolk County",
+      "pass": true
+    },
+    {
+      "check": "crcIowa overall",
+      "pass": true
+    },
+    {
+      "check": "crc_allPolk County",
+      "pass": true
+    },
+    {
+      "check": "crc_allIowa overall",
+      "pass": true
+    },
+    {
+      "check": "No primary BH discoveries",
+      "pass": true
+    },
+    {
+      "check": "No gap-change BH discoveries",
+      "pass": true
+    },
+    {
+      "check": "PSA 2014 contrast",
+      "pass": true
+    },
+    {
+      "check": "Distinct PSA families",
+      "pass": true
+    },
+    {
+      "check": "Stored CRVSCRN 65.1 comparator",
+      "pass": true
+    },
+    {
+      "check": "Common-sample agreement is qualified",
+      "pass": true
+    },
+    {
+      "check": "Cotesting explanation",
+      "pass": true
+    },
+    {
+      "check": "CRC timing discordance",
+      "pass": true
+    },
+    {
+      "check": "Unassigned county weighted share",
+      "pass": true
+    },
+    {
+      "check": "County assigned coverage",
+      "pass": true
+    },
+    {
+      "check": "Only nearby estimates changed",
+      "pass": true
+    },
+    {
+      "check": "Marion sensitivity explicit",
+      "pass": true
+    },
+    {
+      "check": "Four-metro sensitivity separate",
+      "pass": true
+    },
+    {
+      "check": "Expanded breast ages reproduced",
+      "pass": true
+    },
+    {
+      "check": "Independent engine agreement",
+      "pass": true
+    },
+    {
+      "check": "Uploaded revision fully reproduced",
+      "pass": true
+    },
+    {
+      "check": "Suppression estimates_long",
+      "pass": true
+    },
+    {
+      "check": "Suppression disparities_pooled",
+      "pass": true
+    },
+    {
+      "check": "Suppression disparities_annual",
+      "pass": true
+    },
+    {
+      "check": "Suppression age_standardized",
+      "pass": true
+    },
+    {
+      "check": "Findings use corrected CRC",
+      "pass": true
+    },
+    {
+      "check": "Findings distinguish cervical metric",
+      "pass": true
+    },
+    {
+      "check": "Audit explicitly resolves denominator",
+      "pass": true
+    },
+    {
+      "check": "No policy evaluation section",
+      "pass": true
+    },
+    {
+      "check": "Living report synchronized",
+      "pass": true
+    },
+    {
+      "check": "Notebook executed without errors",
+      "pass": true
+    }
+  ]
+}

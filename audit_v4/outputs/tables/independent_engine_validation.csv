@@ -1,0 +1,161 @@
+year,outcome,sex,geo,mean_abs_diff,se_abs_diff
+2012,breast,Women,Polk County,0.0,0.0
+2012,breast,Women,Nearby counties,0.0,0.0
+2012,breast,Women,Other metro counties,0.0,0.0
+2012,breast,Women,Iowa overall,0.0,0.0
+2012,cervical,Women,Polk County,0.0,0.0
+2012,cervical,Women,Nearby counties,0.0,0.0
+2012,cervical,Women,Other metro counties,0.0,0.0
+2012,cervical,Women,Iowa overall,0.0,0.0
+2012,psa,Men,Polk County,0.0,0.0
+2012,psa,Men,Nearby counties,0.0,0.0
+2012,psa,Men,Other metro counties,0.0,0.0
+2012,psa,Men,Iowa overall,0.0,0.0
+2012,crc,Both sexes,Polk County,0.0,0.0
+2012,crc,Both sexes,Nearby counties,0.0,0.0
+2012,crc,Both sexes,Other metro counties,0.0,0.0
+2012,crc,Both sexes,Iowa overall,0.0,0.0
+2012,crc,Women,Polk County,0.0,0.0
+2012,crc,Women,Nearby counties,1.1102230246251565e-16,0.0
+2012,crc,Women,Other metro counties,1.1102230246251565e-16,0.0
+2012,crc,Women,Iowa overall,0.0,0.0
+2012,crc,Men,Polk County,0.0,0.0
+2012,crc,Men,Nearby counties,0.0,0.0
+2012,crc,Men,Other metro counties,0.0,0.0
+2012,crc,Men,Iowa overall,0.0,0.0
+2014,breast,Women,Polk County,0.0,0.0
+2014,breast,Women,Nearby counties,1.1102230246251565e-16,0.0
+2014,breast,Women,Other metro counties,0.0,0.0
+2014,breast,Women,Iowa overall,0.0,0.0
+2014,cervical,Women,Polk County,0.0,0.0
+2014,cervical,Women,Nearby counties,0.0,0.0
+2014,cervical,Women,Other metro counties,0.0,0.0
+2014,cervical,Women,Iowa overall,0.0,0.0
+2014,psa,Men,Polk County,0.0,0.0
+2014,psa,Men,Nearby counties,0.0,0.0
+2014,psa,Men,Other metro counties,0.0,0.0
+2014,psa,Men,Iowa overall,0.0,0.0
+2014,crc,Both sexes,Polk County,0.0,0.0
+2014,crc,Both sexes,Nearby counties,1.1102230246251565e-16,0.0
+2014,crc,Both sexes,Other metro counties,0.0,0.0
+2014,crc,Both sexes,Iowa overall,0.0,0.0
+2014,crc,Women,Polk County,1.1102230246251565e-16,0.0
+2014,crc,Women,Nearby counties,0.0,0.0
+2014,crc,Women,Other metro counties,0.0,0.0
+2014,crc,Women,Iowa overall,0.0,0.0
+2014,crc,Men,Polk County,0.0,6.938893903907228e-18
+2014,crc,Men,Nearby counties,1.1102230246251565e-16,6.938893903907228e-18
+2014,crc,Men,Other metro counties,0.0,3.469446951953614e-18
+2014,crc,Men,Iowa overall,0.0,0.0
+2016,breast,Women,Polk County,0.0,0.0
+2016,breast,Women,Nearby counties,0.0,0.0
+2016,breast,Women,Other metro counties,0.0,0.0
+2016,breast,Women,Iowa overall,0.0,0.0
+2016,cervical,Women,Polk County,0.0,0.0
+2016,cervical,Women,Nearby counties,0.0,0.0
+2016,cervical,Women,Other metro counties,0.0,3.469446951953614e-18
+2016,cervical,Women,Iowa overall,0.0,0.0
+2016,psa,Men,Polk County,0.0,0.0
+2016,psa,Men,Nearby counties,0.0,0.0
+2016,psa,Men,Other metro counties,0.0,3.469446951953614e-18
+2016,psa,Men,Iowa overall,5.551115123125783e-17,0.0
+2016,crc,Both sexes,Polk County,0.0,3.469446951953614e-18
+2016,crc,Both sexes,Nearby counties,0.0,0.0
+2016,crc,Both sexes,Other metro counties,0.0,0.0
+2016,crc,Both sexes,Iowa overall,0.0,0.0
+2016,crc,Women,Polk County,0.0,0.0
+2016,crc,Women,Nearby counties,0.0,0.0
+2016,crc,Women,Other metro counties,0.0,0.0
+2016,crc,Women,Iowa overall,0.0,0.0
+2016,crc,Men,Polk County,0.0,6.938893903907228e-18
+2016,crc,Men,Nearby counties,0.0,6.938893903907228e-18
+2016,crc,Men,Other metro counties,0.0,0.0
+2016,crc,Men,Iowa overall,0.0,0.0
+2018,breast,Women,Polk County,1.1102230246251565e-16,0.0
+2018,breast,Women,Nearby counties,0.0,0.0
+2018,breast,Women,Other metro counties,0.0,0.0
+2018,breast,Women,Iowa overall,1.1102230246251565e-16,0.0
+2018,cervical,Women,Polk County,0.0,0.0
+2018,cervical,Women,Nearby counties,0.0,0.0
+2018,cervical,Women,Other metro counties,0.0,0.0
+2018,cervical,Women,Iowa overall,0.0,0.0
+2018,psa,Men,Polk County,0.0,0.0
+2018,psa,Men,Nearby counties,0.0,0.0
+2018,psa,Men,Other metro counties,0.0,0.0
+2018,psa,Men,Iowa overall,5.551115123125783e-17,0.0
+2018,crc,Both sexes,Polk County,1.1102230246251565e-16,0.0
+2018,crc,Both sexes,Nearby counties,0.0,3.469446951953614e-18
+2018,crc,Both sexes,Other metro counties,0.0,1.734723475976807e-18
+2018,crc,Both sexes,Iowa overall,0.0,8.673617379884035e-19
+2018,crc,Women,Polk County,0.0,0.0
+2018,crc,Women,Nearby counties,0.0,0.0
+2018,crc,Women,Other metro counties,1.1102230246251565e-16,0.0
+2018,crc,Women,Iowa overall,0.0,0.0
+2018,crc,Men,Polk County,0.0,0.0
+2018,crc,Men,Nearby counties,0.0,0.0
+2018,crc,Men,Other metro counties,1.1102230246251565e-16,0.0
+2018,crc,Men,Iowa overall,0.0,0.0
+2020,breast,Women,Polk County,0.0,0.0
+2020,breast,Women,Nearby counties,1.1102230246251565e-16,0.0
+2020,breast,Women,Other metro counties,0.0,0.0
+2020,breast,Women,Iowa overall,1.1102230246251565e-16,0.0
+2020,cervical,Women,Polk County,0.0,0.0
+2020,cervical,Women,Nearby counties,0.0,0.0
+2020,cervical,Women,Other metro counties,0.0,0.0
+2020,cervical,Women,Iowa overall,0.0,0.0
+2020,psa,Men,Polk County,0.0,0.0
+2020,psa,Men,Nearby counties,0.0,0.0
+2020,psa,Men,Other metro counties,0.0,0.0
+2020,psa,Men,Iowa overall,0.0,0.0
+2020,crc,Both sexes,Polk County,0.0,0.0
+2020,crc,Both sexes,Nearby counties,1.1102230246251565e-16,0.0
+2020,crc,Both sexes,Other metro counties,0.0,1.734723475976807e-18
+2020,crc,Both sexes,Iowa overall,0.0,0.0
+2020,crc,Women,Polk County,0.0,0.0
+2020,crc,Women,Nearby counties,1.1102230246251565e-16,0.0
+2020,crc,Women,Other metro counties,0.0,0.0
+2020,crc,Women,Iowa overall,0.0,0.0
+2020,crc,Men,Polk County,0.0,0.0
+2020,crc,Men,Nearby counties,0.0,0.0
+2020,crc,Men,Other metro counties,0.0,0.0
+2020,crc,Men,Iowa overall,1.1102230246251565e-16,0.0
+2022,breast,Women,Polk County,0.0,0.0
+2022,breast,Women,Nearby counties,0.0,0.0
+2022,breast,Women,Other metro counties,0.0,0.0
+2022,breast,Women,Iowa overall,1.1102230246251565e-16,0.0
+2022,cervical,Women,Polk County,0.0,0.0
+2022,cervical,Women,Nearby counties,0.0,6.938893903907228e-18
+2022,cervical,Women,Other metro counties,0.0,0.0
+2022,cervical,Women,Iowa overall,0.0,1.734723475976807e-18
+2022,crc,Both sexes,Polk County,0.0,3.469446951953614e-18
+2022,crc,Both sexes,Nearby counties,0.0,0.0
+2022,crc,Both sexes,Other metro counties,1.1102230246251565e-16,0.0
+2022,crc,Both sexes,Iowa overall,0.0,0.0
+2022,crc,Women,Polk County,1.1102230246251565e-16,0.0
+2022,crc,Women,Nearby counties,0.0,0.0
+2022,crc,Women,Other metro counties,0.0,0.0
+2022,crc,Women,Iowa overall,1.1102230246251565e-16,0.0
+2022,crc,Men,Polk County,0.0,0.0
+2022,crc,Men,Nearby counties,0.0,6.938893903907228e-18
+2022,crc,Men,Other metro counties,1.1102230246251565e-16,0.0
+2022,crc,Men,Iowa overall,0.0,0.0
+2024,breast,Women,Polk County,0.0,0.0
+2024,breast,Women,Nearby counties,0.0,0.0
+2024,breast,Women,Other metro counties,0.0,0.0
+2024,breast,Women,Iowa overall,0.0,1.734723475976807e-18
+2024,cervical,Women,Polk County,0.0,0.0
+2024,cervical,Women,Nearby counties,0.0,6.938893903907228e-18
+2024,cervical,Women,Other metro counties,0.0,0.0
+2024,cervical,Women,Iowa overall,0.0,0.0
+2024,crc,Both sexes,Polk County,0.0,0.0
+2024,crc,Both sexes,Nearby counties,0.0,0.0
+2024,crc,Both sexes,Other metro counties,1.1102230246251565e-16,0.0
+2024,crc,Both sexes,Iowa overall,0.0,0.0
+2024,crc,Women,Polk County,1.1102230246251565e-16,0.0
+2024,crc,Women,Nearby counties,0.0,0.0
+2024,crc,Women,Other metro counties,1.1102230246251565e-16,0.0
+2024,crc,Women,Iowa overall,0.0,1.734723475976807e-18
+2024,crc,Men,Polk County,0.0,0.0
+2024,crc,Men,Nearby counties,0.0,0.0
+2024,crc,Men,Other metro counties,0.0,3.469446951953614e-18
+2024,crc,Men,Iowa overall,0.0,0.0

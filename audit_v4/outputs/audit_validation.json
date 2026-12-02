@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "engine_cells": 160,
+  "max_mean_abs_diff": 1.1102230246251565e-16,
+  "max_se_abs_diff": 6.938893903907228e-18,
+  "CDC_rule_common_n": 1954,
+  "CDC_rule_discordant": 0,
+  "supplementary_family_n": 23,
+  "primary_family_n": 40
+}

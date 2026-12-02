@@ -1,0 +1,6 @@
+rule,n_compared,agreement_pct,sensitivity_pct,specificity_pct,n_discordant,section,weighted_pct,lcl,ucl,n
+current primary rule,2010.0,100.0,100.0,100.0,0.0,agreement,,,,
+codebook item-level rule,2012.0,100.0,100.0,100.0,0.0,agreement,,,,
+official _CRVSCRN (reference),,,,,,prevalence,65.0711990518312,62.350879145779345,67.69679639954941,2012.0
+current primary rule,,,,,,prevalence,65.10816626891055,62.386593858885476,67.73466092612145,2010.0
+codebook item-level rule,,,,,,prevalence,65.0711990518312,62.350879145779345,67.69679639954941,2012.0

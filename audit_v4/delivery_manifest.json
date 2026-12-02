@@ -1,0 +1,455 @@
+{
+  "scope": "Only audit_v4 additions; no raw respondent records.",
+  "files": [
+    {
+      "path": "audit_v4/.gitignore",
+      "bytes": 33,
+      "sha256": "21f8957e70045d1d9e9a13a1f7f98cdccd20f0b943379123b546aa506423a0a7"
+    },
+    {
+      "path": "audit_v4/Cancer_Screening_Audit_v4.ipynb",
+      "bytes": 653875,
+      "sha256": "97ecb9674626d6a1153aa529b99d01c8f6df7926e9877b6755e4f3c46003f44d"
+    },
+    {
+      "path": "audit_v4/README.md",
+      "bytes": 3919,
+      "sha256": "395a7edeefe13e3f99c7579ba644b5ab464f937984d8adefed46a7e934b96bd6"
+    },
+    {
+      "path": "audit_v4/REPORT.md",
+      "bytes": 19694,
+      "sha256": "fad85a6960f895739a4f7ee5d08e5a5270898706c5ccbdea4a0c2136bb6efca7"
+    },
+    {
+      "path": "audit_v4/additional_checks.py",
+      "bytes": 4541,
+      "sha256": "1d09d128649735fabdb37d8a555cff020f97cfed38a2857cdabd2a2eac022a7b"
+    },
+    {
+      "path": "audit_v4/analysis.py",
+      "bytes": 23194,
+      "sha256": "00d7defbde02b441a649d781e45b14b5ce90609d1513a501575a479f00c4f58c"
+    },
+    {
+      "path": "audit_v4/audit_checks.py",
+      "bytes": 7715,
+      "sha256": "f757323f7c07e85114c9501373f2026a4ebd1fdac672144ea4a0f1b2558e8eb2"
+    },
+    {
+      "path": "audit_v4/build_reports.py",
+      "bytes": 34233,
+      "sha256": "fa53c8aa11e0687de982eb69234d598d56edae33cdd026717deec11ef2f05b79"
+    },
+    {
+      "path": "audit_v4/county_crosswalk.py",
+      "bytes": 13358,
+      "sha256": "db41343588dd55125a988d7cc686ffa18bdef90a8b3b40cc5f9def6e5e4c5ce8"
+    },
+    {
+      "path": "audit_v4/execute_notebook.py",
+      "bytes": 2070,
+      "sha256": "1c0eb271962c27c6bfcf49683eda0ffd7e725a6cb036ad68c89bb9a975ca1c38"
+    },
+    {
+      "path": "audit_v4/outputs/audit_validation.json",
+      "bytes": 251,
+      "sha256": "fc71adb56065421e75ccf9b4c5b36944ac19c430767871d8becd018e829f3718"
+    },
+    {
+      "path": "audit_v4/outputs/delivery_validation.json",
+      "bytes": 3079,
+      "sha256": "b1c34b7ac25ed9912f7dcdc1268b438b919304826a8fe556d81618a8c00d42bf"
+    },
+    {
+      "path": "audit_v4/outputs/figures/expanded_measures.pdf",
+      "bytes": 27846,
+      "sha256": "178723af422f70d839bf66ede880a13ac3d4fbad864ba58cb18bb66fdbf9278c"
+    },
+    {
+      "path": "audit_v4/outputs/figures/expanded_measures.png",
+      "bytes": 204403,
+      "sha256": "e047560922982310095c09497c5eae7ba43454de7a1955a0b6b1d3fc3c16c36a"
+    },
+    {
+      "path": "audit_v4/outputs/figures/income_disparities.pdf",
+      "bytes": 20261,
+      "sha256": "323e08dbe0eeeb3a1866e323860d937623ceb7da8f1e4efda17bfdd5b5cb1b52"
+    },
+    {
+      "path": "audit_v4/outputs/figures/income_disparities.png",
+      "bytes": 93615,
+      "sha256": "0b07aafaed78908439047dff889f61c65633662f603b6015c47f70c29be2c567"
+    },
+    {
+      "path": "audit_v4/outputs/figures/screening_trends.pdf",
+      "bytes": 46940,
+      "sha256": "7ac0ad7abf568109cbc01d62cfe93186944bf0d2ce9d6f1e7f4f9b33f12e9202"
+    },
+    {
+      "path": "audit_v4/outputs/figures/screening_trends.png",
+      "bytes": 448726,
+      "sha256": "aac08b27864274206ce77801fa40048a831bf19f2ff8c36d0366f15ab94614e4"
+    },
+    {
+      "path": "audit_v4/outputs/provenance.json",
+      "bytes": 2827,
+      "sha256": "8a574cbbf3e12a65e58d30dcc7fd67d8166f7be6c2ca43dd96d6a0a87d3adb37"
+    },
+    {
+      "path": "audit_v4/outputs/quality_checks.json",
+      "bytes": 237,
+      "sha256": "0d3f7a4cf5c0f5ec92246e166c2a8f13a25d273ec3aa01736aeecd767f4278d7"
+    },
+    {
+      "path": "audit_v4/outputs/tables/age_standardized.csv",
+      "bytes": 30351,
+      "sha256": "58ba9cc541441ec991beb1f7fb4dc6abdc4c30088aca348ea5201ab4df6f9513"
+    },
+    {
+      "path": "audit_v4/outputs/tables/cervical_definition_bridge.csv",
+      "bytes": 4404,
+      "sha256": "08cba228ca16d2a37a745da480e8a56e018181e91b6c8e25486d358b9d3564ca"
+    },
+    {
+      "path": "audit_v4/outputs/tables/cervical_discordance_patterns.csv",
+      "bytes": 93,
+      "sha256": "2bc70b579d0182fbb8ec3a557ce4ab59efc6ba4b46a673f2ee74e6e0f3afa310"
+    },
+    {
+      "path": "audit_v4/outputs/tables/cervical_validation_scope.csv",
+      "bytes": 193,
+      "sha256": "fcbfd40a785ca42ff98921a03328be7563d0b6491b2bc6274202dff20560bb04"
+    },
+    {
+      "path": "audit_v4/outputs/tables/county_assignment_coverage.csv",
+      "bytes": 1129,
+      "sha256": "145f18f57fef07a0054e57af3d5003662f14c5e08bd4eb1067774c287cbe96e4"
+    },
+    {
+      "path": "audit_v4/outputs/tables/coverage.csv",
+      "bytes": 24393,
+      "sha256": "07d6f23025ed8182e6f281ceedbf0b11563997242cabe4e11b8717dab02136bf"
+    },
+    {
+      "path": "audit_v4/outputs/tables/crc_definition_bridge.csv",
+      "bytes": 3523,
+      "sha256": "06d0da3250e7b8021ddae9b86e972e2ccd0a099a0580c6bbde9dadb7f815ceec"
+    },
+    {
+      "path": "audit_v4/outputs/tables/crc_discordance_patterns.csv",
+      "bytes": 53,
+      "sha256": "83f4c8c207cddcfea885a11b8b4e4c5d20502d05fcec7376a2d110a2b0055e16"
+    },
+    {
+      "path": "audit_v4/outputs/tables/design_diagnostics.csv",
+      "bytes": 1098,
+      "sha256": "5304af33620a29dc9f99827433b02b5aa87957ff6ab20cfa541afe8b5dddb4e8"
+    },
+    {
+      "path": "audit_v4/outputs/tables/disparities_annual.csv",
+      "bytes": 399440,
+      "sha256": "5ac235d1f72b1d5d4b747b34b39f5b8689312c5af7c118ed046a278be32f0aaa"
+    },
+    {
+      "path": "audit_v4/outputs/tables/disparities_pooled.csv",
+      "bytes": 127266,
+      "sha256": "9868c711c0a11bb8d828fb1f8bf6c93755582b7bf0df8f5cd3c720a66cafe3ec"
+    },
+    {
+      "path": "audit_v4/outputs/tables/disparity_contrasts.csv",
+      "bytes": 12282,
+      "sha256": "f7e3b17f54194907f4c7107e16f7e9743c5a4c9c100f0f6986578dcb54a6af69"
+    },
+    {
+      "path": "audit_v4/outputs/tables/estimates_long.csv",
+      "bytes": 63888,
+      "sha256": "0a0eb097799f6c98be60796e5e802d25b419c89a93c5b19d2bd5fdfb2d1d66cc"
+    },
+    {
+      "path": "audit_v4/outputs/tables/gap_change.csv",
+      "bytes": 5006,
+      "sha256": "97e3ec3b77dba9d714d3e5c297100bab31dfdb78a1dae717ca37f6e41ff7dae7"
+    },
+    {
+      "path": "audit_v4/outputs/tables/independent_engine_validation.csv",
+      "bytes": 7327,
+      "sha256": "5a0b44383745d4d18ff8026e91f62f48b4090112f722e11f79fc2d5ef1313752"
+    },
+    {
+      "path": "audit_v4/outputs/tables/missing_outcome_bounds.csv",
+      "bytes": 14498,
+      "sha256": "56021cf73d3c33bc0861484e34cf4e15cf9e9f8accda10ab2212a05316ab1486"
+    },
+    {
+      "path": "audit_v4/outputs/tables/official_variable_validation.csv",
+      "bytes": 608,
+      "sha256": "fc84193b5929e174b4d7fb281a5bbeeb6ee78517c4ed3456c5a66b1c4d024f9f"
+    },
+    {
+      "path": "audit_v4/outputs/tables/polk_vs_iowa_gap.csv",
+      "bytes": 5786,
+      "sha256": "02fad94aea9cb7dd71d631ffab36068954f35223daaf44441b1cd325acc9823c"
+    },
+    {
+      "path": "audit_v4/outputs/tables/psa_multiplicity_families.csv",
+      "bytes": 1066,
+      "sha256": "1ef7e2c5fedbfb76bfaaccd4175b1f402250c4d436bfd8fc671714e7ace681b4"
+    },
+    {
+      "path": "audit_v4/outputs/tables/record_level_checks.csv",
+      "bytes": 278,
+      "sha256": "483bc67333b5474956668b5071373752c173e0d6da53e8c2ca998491cba7ba62"
+    },
+    {
+      "path": "audit_v4/outputs/tables/sample_composition.csv",
+      "bytes": 190187,
+      "sha256": "8fad1eb773d4dc2dd042029ea03ddc508431b30de92fb751c061517d62a3afc2"
+    },
+    {
+      "path": "audit_v4/outputs/tables/sensitivity_estimates.csv",
+      "bytes": 272392,
+      "sha256": "cb6255f4184d66e828817a4e9ddd8d250324fe8ac41f8d437712ddf130d930be"
+    },
+    {
+      "path": "audit_v4/outputs/tables/statsmodels_mean_validation.csv",
+      "bytes": 13875,
+      "sha256": "5e4be46cc7ed4fff63f36c2f4e7fa312b7c9a0f5c3c43913cd09717762d26e8a"
+    },
+    {
+      "path": "audit_v4/outputs/tables/study_population.csv",
+      "bytes": 12814,
+      "sha256": "ddcf6f0de98c2663e93f6867c1fb6663de8bab94f8423e28085525d9df21551f"
+    },
+    {
+      "path": "audit_v4/outputs/tables/supplementary_polk_gaps.csv",
+      "bytes": 3514,
+      "sha256": "0f70785a3f31fe488505033a5c4c7bd791c527dcb234250c2931dc3117285679"
+    },
+    {
+      "path": "audit_v4/outputs/tables/trends.csv",
+      "bytes": 4556,
+      "sha256": "ce33cd7333621a267dadc8578094458f34c48bbeb669f40758645acc965a8724"
+    },
+    {
+      "path": "audit_v4/outputs/tables/uploaded_table_reproduction.csv",
+      "bytes": 507,
+      "sha256": "828604cbe905633f3ef5ee9dd2775d6c3a3d527813586f68b7e3dcbc51d030f9"
+    },
+    {
+      "path": "audit_v4/outputs/tables/v2_v4_primary_reconciliation.csv",
+      "bytes": 10662,
+      "sha256": "e3908c5d7111864e08ce74a2d61ad10f4fcdde11864b6321d352376b2cf1b7e4"
+    },
+    {
+      "path": "audit_v4/outputs/tables/variance_validation.csv",
+      "bytes": 14735,
+      "sha256": "5cfad65465c6817eff7b3843d8f5d08e22a7a861310f545486f3354f2265a485"
+    },
+    {
+      "path": "audit_v4/plots.py",
+      "bytes": 4292,
+      "sha256": "8ff480c229d026e3fec59b1260785552de13039c51943a8985fd488af77957b6"
+    },
+    {
+      "path": "audit_v4/reference_update/ORIGINAL_README.md",
+      "bytes": 3999,
+      "sha256": "6360826b46c7d09d919a8882700808c37fe7d848d86a83e0bbfd7d68ae299cd3"
+    },
+    {
+      "path": "audit_v4/reference_update/README.md",
+      "bytes": 494,
+      "sha256": "e4cad28ab8521ed2373081cdbe3f94e12e1452edd48c87b9571a5bbb33e900c5"
+    },
+    {
+      "path": "audit_v4/reference_update/analysis_tables.py",
+      "bytes": 10514,
+      "sha256": "2bcc1ffabfe37954f64a92b36c42a4553ae03be6539ca69d91d1283e04bae35f"
+    },
+    {
+      "path": "audit_v4/reference_update/build_report.py",
+      "bytes": 40587,
+      "sha256": "08e5ed56dc9a4c2882da12ef8b189f0236c75b9c2c31e2f15639a7d7618c4479"
+    },
+    {
+      "path": "audit_v4/reference_update/county_crosswalk.py",
+      "bytes": 13197,
+      "sha256": "b7496afaa1d5aa00e17e88950b5154217183a6dd23c8db270511875eff94fcc9"
+    },
+    {
+      "path": "audit_v4/reference_update/expected_tables/coverage.csv",
+      "bytes": 2251,
+      "sha256": "bfcad60243628df5a95193f2e246ac5e8838fb4cfa31fcef1690984b6ff7eb7f"
+    },
+    {
+      "path": "audit_v4/reference_update/expected_tables/data_summary.csv",
+      "bytes": 94,
+      "sha256": "c035fa377b54e310691fad86992bceebec7b4fbff87391aba5814f695c40201e"
+    },
+    {
+      "path": "audit_v4/reference_update/expected_tables/disparities_pooled.csv",
+      "bytes": 25812,
+      "sha256": "f1c472d1ba07f7df2051986650e5061a8d7b45fd46ebcda92c5e5b678be12c73"
+    },
+    {
+      "path": "audit_v4/reference_update/expected_tables/estimates_long.csv",
+      "bytes": 31487,
+      "sha256": "f3f961cb73978dfe319e3b393fe072b2e7adccaebcc57b14b30cea386582b37f"
+    },
+    {
+      "path": "audit_v4/reference_update/expected_tables/gap_change.csv",
+      "bytes": 3103,
+      "sha256": "91f1f3c20bbb645b7e11966f6dadbdd29cc48f0a4a8ebb7d9af3b7ce41f5eff0"
+    },
+    {
+      "path": "audit_v4/reference_update/expected_tables/polk_vs_iowa_gap.csv",
+      "bytes": 5310,
+      "sha256": "32a2cee58381a565c80a3015de0d096900e65d7521ae2d3d3c4a5dd6f87b005d"
+    },
+    {
+      "path": "audit_v4/reference_update/expected_tables/sensitivity_estimates.csv",
+      "bytes": 217075,
+      "sha256": "3e24b61e40a8b1904243fd2f0a399c679da8166e776eee8885b46ff1cfdf7525"
+    },
+    {
+      "path": "audit_v4/reference_update/expected_tables/sensitivity_gap_conservative.csv",
+      "bytes": 6119,
+      "sha256": "e52a27269ac048876424efe466d065dfb61f16d5563e2ef2cdc024d8f73e9a67"
+    },
+    {
+      "path": "audit_v4/reference_update/expected_tables/study_population.csv",
+      "bytes": 574,
+      "sha256": "31cc6f13e3119dd1bedfa8cd5bd7425802c577064d3a2545868d86609073afd3"
+    },
+    {
+      "path": "audit_v4/reference_update/expected_tables/trends.csv",
+      "bytes": 2624,
+      "sha256": "e8f02dac6e92fdc8125578ed80abb96c4341b9dd4ec65a7c0da5d24906bc5185"
+    },
+    {
+      "path": "audit_v4/reference_update/expected_tables/trends_all_waves.csv",
+      "bytes": 2566,
+      "sha256": "91b9dc8510d7abe9f034f3ef771fe8b26725bb25fcb68bb1178432c24c7dbeb9"
+    },
+    {
+      "path": "audit_v4/reference_update/expected_tables/validation_cervical_2024.csv",
+      "bytes": 546,
+      "sha256": "45181a0da4c74a897c228acc4e0aa51479adc68e57d62f2be038a66d397ef03e"
+    },
+    {
+      "path": "audit_v4/reference_update/figures.py",
+      "bytes": 13787,
+      "sha256": "5d581001153d2f70afd54f7fe1b97d7bce6aacd986e82f58f6550b21c6e73072"
+    },
+    {
+      "path": "audit_v4/reference_update/harmonize_screening.py",
+      "bytes": 20489,
+      "sha256": "c1d6161049d9745c0944858372fb0c6000b0b2a48165371de1156607038b71ca"
+    },
+    {
+      "path": "audit_v4/reference_update/make_outputs.py",
+      "bytes": 10086,
+      "sha256": "c7ad6ddf502c17ba73cd6dc05342db2372823b5480471df54fa02a5638b16fb2"
+    },
+    {
+      "path": "audit_v4/reference_update/screening_config.py",
+      "bytes": 5005,
+      "sha256": "ee0dce515497d7635b1d247991b0cbf6a73135b121c0da4ea5aef9de4ddfb50a"
+    },
+    {
+      "path": "audit_v4/reference_update/sensitivity.py",
+      "bytes": 5113,
+      "sha256": "3544409a5dffb68901d3f3290ef1bbb037718cba2ba30f2622410ec79485f78a"
+    },
+    {
+      "path": "audit_v4/reference_update/survey_estimates.py",
+      "bytes": 7175,
+      "sha256": "244843a0b100f09e965cff29a64d68475efa3f49313dff1d680c9a711cf9f4e0"
+    },
+    {
+      "path": "audit_v4/reference_update/validate_cervical_2024.py",
+      "bytes": 5788,
+      "sha256": "cc978f80b6379b8d53662c5803935051caa9d0876b66582f9e94d01d2a576b0c"
+    },
+    {
+      "path": "audit_v4/reference_v2/estimates_long.csv",
+      "bytes": 63872,
+      "sha256": "9aca21a2b4bb5325f697cfbd60e937f632bd89f189967d88a7a2fe724347024b"
+    },
+    {
+      "path": "audit_v4/reference_v2/provenance.json",
+      "bytes": 2592,
+      "sha256": "75a44e3724f8da5dec52a3420cb51bc621ef2ff58d94b07c80d456fe5aa04bdb"
+    },
+    {
+      "path": "audit_v4/reports/Audit_Report.docx",
+      "bytes": 42520,
+      "sha256": "48fbdf2be36900c52534a80e36b1a03e55097e43a5dc130d98c3df0a36f15c09"
+    },
+    {
+      "path": "audit_v4/reports/Audit_Report.md",
+      "bytes": 9409,
+      "sha256": "27f01edbb361518a190ad5881e10f2ba83f2585e6016ca4cbf3305cb8e52970a"
+    },
+    {
+      "path": "audit_v4/reports/Audit_Report.pdf",
+      "bytes": 122707,
+      "sha256": "c6522dfe634129afc2bfc974ae6c88c50a55b616dd9d0c69b6a7de3ac5f06602"
+    },
+    {
+      "path": "audit_v4/reports/Final_Findings.docx",
+      "bytes": 693962,
+      "sha256": "eaff503c05149bd90b1fe6962194194895bba8379e7093756f95185659a6da0c"
+    },
+    {
+      "path": "audit_v4/reports/Final_Findings.md",
+      "bytes": 19703,
+      "sha256": "a28b6f6b791e821bdb63ef0cab8c06f014635d1215bee2806909210311297cf5"
+    },
+    {
+      "path": "audit_v4/reports/Final_Findings.pdf",
+      "bytes": 870639,
+      "sha256": "5ed1acf7196a924cac11e8ff04d94e88101eec9a779537f2008a3cbe354a5d96"
+    },
+    {
+      "path": "audit_v4/reports/One_Page_Brief.docx",
+      "bytes": 38532,
+      "sha256": "83c322eac68cf733ef6ac1e16968654734d4bd1831ff2afcffccb978d366f896"
+    },
+    {
+      "path": "audit_v4/reports/One_Page_Brief.md",
+      "bytes": 2255,
+      "sha256": "304f690b8b3042c5ea910c361f981187747f709d436037d81100c1b114d83f34"
+    },
+    {
+      "path": "audit_v4/reports/One_Page_Brief.pdf",
+      "bytes": 40973,
+      "sha256": "f7bd2775d965cb172068d569da25da4fc6ad38be17a5f396086dd34119304db4"
+    },
+    {
+      "path": "audit_v4/reproduce_update.py",
+      "bytes": 1246,
+      "sha256": "17b85e0f20870fd31889044acdd9eccbfbaef6bcfc5ca30978621c6f9bcfb9d8"
+    },
+    {
+      "path": "audit_v4/requirements.txt",
+      "bytes": 128,
+      "sha256": "0896dea1f3cbfa976f912a361f0d35b0af0bf811063cefdde872e0f7f20dd49a"
+    },
+    {
+      "path": "audit_v4/source_codebooks.csv",
+      "bytes": 4470,
+      "sha256": "915b9153305ee9eb57f75cd36d0e388cc6b119d2fd233ac13dde47688cb07f65"
+    },
+    {
+      "path": "audit_v4/source_versions.json",
+      "bytes": 5499,
+      "sha256": "877187dbe3d860c658c9b578abe8d26b8841418ec72fe14d0967fabff1449f38"
+    },
+    {
+      "path": "audit_v4/validate_delivery.py",
+      "bytes": 5640,
+      "sha256": "8d1499e338110612fbede986930f63c29b6c466cf1fb9b4beb78f59a79e7ed94"
+    }
+  ]
+}

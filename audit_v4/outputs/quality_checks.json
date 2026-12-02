@@ -1,0 +1,8 @@
+{
+  "ternary_logic": "pass",
+  "timing_boundaries": "pass",
+  "crc_modality_monotonicity": "pass",
+  "hysterectomy_eligibility": "pass",
+  "variance_reference": "pass",
+  "design_filter": "Iowa only; positive complete design variables"
+}

@@ -1,0 +1,152 @@
+{
+  "audit_repository": "jsemprini/polk-brfss-test2",
+  "audit_commit": "520411bb29ab817e098d3984fa64f047bb995e5d",
+  "source_raw_commit": "b504a8979ef87bc128c07adb03f4cadcb2c29eea",
+  "uploaded_zip_sha256": "e9e055ec022611aa9c35d8d0421f51139066c9c19386dbea8bedfa0f4e37470f",
+  "reference_v2_estimates_sha256": "9aca21a2b4bb5325f697cfbd60e937f632bd89f189967d88a7a2fe724347024b",
+  "test_v3_commit": "8ebeb3ce8c322f835d728bf5afb4f8b8a03e2d48",
+  "test_v3_repository": "jsemprini/polk-brfss-test2",
+  "test_v3_identical_to_uploaded_helpers": true,
+  "test_v3_files": [
+    {
+      "path": "test_v3/Cancer_Screening_BRFSS_Iowa_2011_2025.ipynb",
+      "sha256": "63159fbf60391f3ae902cf85dd9eab52399dd00e033afb857a1837dace6a4696"
+    },
+    {
+      "path": "test_v3/README",
+      "sha256": "fafed3ddf1d1b6b45456f41004d28bf737a6db2926e5087865d2efc4d40eeced"
+    },
+    {
+      "path": "test_v3/README.md",
+      "sha256": "6360826b46c7d09d919a8882700808c37fe7d848d86a83e0bbfd7d68ae299cd3"
+    },
+    {
+      "path": "test_v3/REPORT.md",
+      "sha256": "a23f01f88a03094179c46b461435bc5cd261a93eb66a546ade6aaf56675456b1"
+    },
+    {
+      "path": "test_v3/analysis_tables.py",
+      "sha256": "2bcc1ffabfe37954f64a92b36c42a4553ae03be6539ca69d91d1283e04bae35f"
+    },
+    {
+      "path": "test_v3/build_notebook.py",
+      "sha256": "9aa6e1440516fc9e73bf48b658157f8c56b40b09badcb7c160791bbbb5fb9f1c"
+    },
+    {
+      "path": "test_v3/build_report.py",
+      "sha256": "08e5ed56dc9a4c2882da12ef8b189f0236c75b9c2c31e2f15639a7d7618c4479"
+    },
+    {
+      "path": "test_v3/check_audit_claims.py",
+      "sha256": "487aef027d59d1d0b2dba12fa054b1fde54f83ce9beabcbde6c44d40aad75ab3"
+    },
+    {
+      "path": "test_v3/county_crosswalk.py",
+      "sha256": "b7496afaa1d5aa00e17e88950b5154217183a6dd23c8db270511875eff94fcc9"
+    },
+    {
+      "path": "test_v3/coverage.csv",
+      "sha256": "bfcad60243628df5a95193f2e246ac5e8838fb4cfa31fcef1690984b6ff7eb7f"
+    },
+    {
+      "path": "test_v3/data_summary.csv",
+      "sha256": "c035fa377b54e310691fad86992bceebec7b4fbff87391aba5814f695c40201e"
+    },
+    {
+      "path": "test_v3/disparities_pooled.csv",
+      "sha256": "f1c472d1ba07f7df2051986650e5061a8d7b45fd46ebcda92c5e5b678be12c73"
+    },
+    {
+      "path": "test_v3/estimates_long.csv",
+      "sha256": "f3f961cb73978dfe319e3b393fe072b2e7adccaebcc57b14b30cea386582b37f"
+    },
+    {
+      "path": "test_v3/fig1_trends.png",
+      "sha256": "7aeb3b0143a8e906c374259d2957183022809bfaf9abd2b2c99c5a32b0ed0d39"
+    },
+    {
+      "path": "test_v3/fig2_polk_gap.png",
+      "sha256": "dcc63bc8389c90d11a64b8d36798e4dffcd111d6ef86c0613b0331b6a112415e"
+    },
+    {
+      "path": "test_v3/fig3_disparities_breast.png",
+      "sha256": "42a34344035aa1560f4c8937b5e53ae18845f7d77b7378affe02056173edd616"
+    },
+    {
+      "path": "test_v3/fig3_disparities_crc.png",
+      "sha256": "50c03dab6bc693bc42dc26725c9a47b38219df4f456b976d82551ccdf3b6937e"
+    },
+    {
+      "path": "test_v3/fig3_disparities_psa.png",
+      "sha256": "70fc1e514eda6bc71ff65da7bb612608d8172d782e929ea4fd4559a206549264"
+    },
+    {
+      "path": "test_v3/fig4_coverage.png",
+      "sha256": "6333203a8ce5c17d2abfb06c2beb60ada3c5d32346b8c1d1a61570604b397680"
+    },
+    {
+      "path": "test_v3/figures.py",
+      "sha256": "5d581001153d2f70afd54f7fe1b97d7bce6aacd986e82f58f6550b21c6e73072"
+    },
+    {
+      "path": "test_v3/gap_change.csv",
+      "sha256": "91f1f3c20bbb645b7e11966f6dadbdd29cc48f0a4a8ebb7d9af3b7ce41f5eff0"
+    },
+    {
+      "path": "test_v3/harmonize_screening.py",
+      "sha256": "c1d6161049d9745c0944858372fb0c6000b0b2a48165371de1156607038b71ca"
+    },
+    {
+      "path": "test_v3/make_outputs.py",
+      "sha256": "c7ad6ddf502c17ba73cd6dc05342db2372823b5480471df54fa02a5638b16fb2"
+    },
+    {
+      "path": "test_v3/polk_vs_iowa_gap.csv",
+      "sha256": "32a2cee58381a565c80a3015de0d096900e65d7521ae2d3d3c4a5dd6f87b005d"
+    },
+    {
+      "path": "test_v3/requirements.txt",
+      "sha256": "de41ff9381ddef777a9b01dc69f6242b9e0b41945cdbc93746454d096bd0326b"
+    },
+    {
+      "path": "test_v3/screening_config.py",
+      "sha256": "ee0dce515497d7635b1d247991b0cbf6a73135b121c0da4ea5aef9de4ddfb50a"
+    },
+    {
+      "path": "test_v3/sensitivity.py",
+      "sha256": "3544409a5dffb68901d3f3290ef1bbb037718cba2ba30f2622410ec79485f78a"
+    },
+    {
+      "path": "test_v3/sensitivity_estimates.csv",
+      "sha256": "3e24b61e40a8b1904243fd2f0a399c679da8166e776eee8885b46ff1cfdf7525"
+    },
+    {
+      "path": "test_v3/sensitivity_gap_conservative.csv",
+      "sha256": "e52a27269ac048876424efe466d065dfb61f16d5563e2ef2cdc024d8f73e9a67"
+    },
+    {
+      "path": "test_v3/study_population.csv",
+      "sha256": "31cc6f13e3119dd1bedfa8cd5bd7425802c577064d3a2545868d86609073afd3"
+    },
+    {
+      "path": "test_v3/survey_estimates.py",
+      "sha256": "244843a0b100f09e965cff29a64d68475efa3f49313dff1d680c9a711cf9f4e0"
+    },
+    {
+      "path": "test_v3/trends.csv",
+      "sha256": "e8f02dac6e92fdc8125578ed80abb96c4341b9dd4ec65a7c0da5d24906bc5185"
+    },
+    {
+      "path": "test_v3/trends_all_waves.csv",
+      "sha256": "91b9dc8510d7abe9f034f3ef771fe8b26725bb25fcb68bb1178432c24c7dbeb9"
+    },
+    {
+      "path": "test_v3/validate_cervical_2024.py",
+      "sha256": "cc978f80b6379b8d53662c5803935051caa9d0876b66582f9e94d01d2a576b0c"
+    },
+    {
+      "path": "test_v3/validation_cervical_2024.csv",
+      "sha256": "45181a0da4c74a897c228acc4e0aa51479adc68e57d62f2be038a66d397ef03e"
+    }
+  ]
+}
